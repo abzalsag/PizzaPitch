@@ -1,0 +1,43 @@
+Алматыдан 300 мыңға дейін айфон керек	brand=Apple location=Almaty max_price=300000
+Астанада ноутбук іздеп жүрмін	category=laptop location=Astana
+Шымкентте арзан құлаққап	category=headphones location=Shymkent
+Жеке сатушыдан телефон керек	seller_type=private category=smartphone
+Дүкеннен планшет керек	seller_type=business category=tablet
+Алматыда Samsung Galaxy S24 керек	brand=Samsung model=galaxy_s24
+Айфон 15 бағасы қандай	model=iphone_15
+Қарағандыда сағат бар ма	category=watch location=Karaganda
+Маған 200000 теңгеге дейін смартфон керек	max_price=200000 category=smartphone
+100 мыңнан бастап телефон ізде	min_price=100000
+Астанадан макбук тауып бер	brand=Apple category=laptop
+Маған Xiaomi телефон керек	brand=Xiaomi
+Sony құлаққап керек	brand=Sony category=headphones
+Lenovo ноутбугы қанша	brand=Lenovo category=laptop
+Алматыда 350 000 тг дейін айфон 15 Pro	model=iphone_15_pro max_price=350000
+Найди айфон до 300,000 в Алматы	location=Almaty max_price=300000 brand=Apple
+Ноутбук в Астане до 500 тыс	category=laptop max_price=500000
+Сравни цены на Samsung Galaxy S24	model=galaxy_s24 brand=Samsung
+Наушники в Шымкенте	location=Shymkent category=headphones
+Телефон от 150000 до 300000	min_price=150000 max_price=300000
+Покажи планшеты Apple	brand=Apple category=tablet
+Часы от частного продавца	category=watch seller_type=private
+Смартфон из магазина	seller_type=business
+Найди Redmi Note 13	model=redmi_note_13 brand=Xiaomi
+Сколько стоит iPhone 15 128 GB	model=iphone_15 max_price=None
+Ноутбук Asus в Караганде	location=Karaganda brand=Asus
+Наушники Sony до 90 тысяч	brand=Sony max_price=90000
+Покажи MacBook Air M2	model=macbook_air_m2
+Телефон Huawei в Алматы	brand=Huawei location=Almaty
+Планшет на маркетплейсе	seller_type=external category=tablet
+Ақтауда теледидар іздеймін	location=Aktau category=tv
+Колонка JBL в Уральске	location=Oral category=speaker
+Өскеменде камера керек	location=Oskemen category=camera
+Планшет в Павлодаре	location=Pavlodar category=tablet
+Алматыда Zara худи M керек	brand=Zara model=худи size=M location=Almaty
+Bershka джинсы в Астане	brand=Bershka model=джинсы location=Astana
+Pull & Bear қара футболка	brand=Pull&Bear color=Қара model=футболка
+Кроссовки Nike размер 42	brand=Nike category=shoes size=42
+Атыраудан көк көйлек керек	location=Atyrau color=Көк category=clothing
+almatyda zara hudi m kerek	brand=Zara model=худи size=M location=Almaty
+astanada aifon 15 300k dein	brand=Apple location=Astana max_price=300000
+Nike krossovki 42	brand=Nike category=shoes size=42
+Samsung телефон до 200к	brand=Samsung max_price=200000

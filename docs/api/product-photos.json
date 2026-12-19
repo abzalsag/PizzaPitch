@@ -1,0 +1,1447 @@
+{
+  "a111831.png": {
+    "model": "Apple iPhone 15",
+    "page": "https://support.apple.com/en-us/111831",
+    "image": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/iphone_15_hero.png"
+  },
+  "a121031.png": {
+    "model": "Apple iPhone 16 Pro",
+    "page": "https://support.apple.com/en-us/121031",
+    "image": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/121031-iphone-16-pro.png"
+  },
+  "a111832.png": {
+    "model": "Apple Watch Ultra 2",
+    "page": "https://support.apple.com/en-us/111832",
+    "image": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/111832-watch-ultra-2.png"
+  },
+  "a118551.png": {
+    "model": "Apple MacBook Air M3",
+    "page": "https://support.apple.com/en-us/118551",
+    "image": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/mba_13_m3_2024_hero.png"
+  },
+  "a111883.png": {
+    "model": "Apple MacBook Air M1",
+    "page": "https://support.apple.com/en-us/111883",
+    "image": "https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111883_macbookair.png"
+  },
+  "a119894.png": {
+    "model": "Apple iPad Air",
+    "page": "https://support.apple.com/en-us/119894",
+    "image": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/ipad-air-11-inch-m2.png"
+  },
+  "ss.jpg": {
+    "model": "Samsung Galaxy S24",
+    "page": "https://shop.samsung.com/ie/galaxy-s24-onyx-black-128gb",
+    "image": "https://shop.samsung.com/ie/images/products/29495/30863/600x600/SM-S921BZKDEUB.jpg"
+  },
+  "mi.png": {
+    "model": "Xiaomi Redmi Note 13",
+    "page": "https://www.mi.com/global/product/redmi-note-13/",
+    "image": "https://i02.appmifile.com/994_operatorx_operatorx_opx/11/01/2024/72a71b312950178179eeb71425ef8def.png"
+  },
+  "m14.png": {
+    "model": "Xiaomi Redmi Note 14",
+    "page": "https://www.mi.com/global/product/redmi-note-14/",
+    "image": "https://i02.appmifile.com/435_operatorx_operatorx_opx/03/03/2025/0c97b47c46fd8daf8eb3995840a2a0af.png"
+  },
+  "m13.png": {
+    "model": "Xiaomi Redmi 13",
+    "page": "https://www.mi.com/global/product/redmi-13/",
+    "image": "https://i02.appmifile.com/580_operatorx_operatorx_opx/05/06/2024/b6ab95ebbd9fb402b423ba9963522a80.png"
+  },
+  "m14t.png": {
+    "model": "Xiaomi 14T",
+    "page": "https://www.mi.com/global/product/xiaomi-14t/",
+    "image": "https://i02.appmifile.com/293_operatorx_operatorx_opx/27/09/2024/d714b3e4e95bd2d4817f5d3458b92c45.png"
+  },
+  "mu.png": {
+    "model": "Xiaomi 14 Ultra",
+    "page": "https://www.mi.com/global/product/xiaomi-14-ultra/",
+    "image": "https://i02.appmifile.com/91_operatorx_operatorx_opx/24/02/2024/4eafcd40186edde466860564f9ff71e9.png"
+  },
+  "mp.png": {
+    "model": "Xiaomi Redmi Note 13 Pro",
+    "page": "https://www.mi.com/global/product/redmi-note-13-pro/",
+    "image": "https://i02.appmifile.com/13_operatorx_operatorx_opx/11/01/2024/25da829b5997ff8aea28af388df3b8df.png"
+  },
+  "pad6.png": {
+    "model": "Xiaomi Pad 6",
+    "page": "https://www.mi.com/global/product/xiaomi-pad-6/",
+    "image": "https://i02.appmifile.com/896_operatorx_operatorx_opx/31/08/2023/777129f39f90fe8479cf5489f9a1e509.png"
+  },
+  "pad7.png": {
+    "model": "Xiaomi Pad 7",
+    "page": "https://www.mi.com/global/product/xiaomi-pad-7/",
+    "image": "https://i02.appmifile.com/542_operatorx_operatorx_opx/02/03/2025/74faca2e3c1cad5a154a3b2aa32923a1.png"
+  },
+  "se.png": {
+    "model": "Xiaomi Redmi Pad SE",
+    "page": "https://www.mi.com/global/product/redmi-pad-se/",
+    "image": "https://i02.appmifile.com/198_operatorx_operatorx_opx/21/08/2023/eed6bb19f368e5c633022646ad7db500.png"
+  },
+  "s3.png": {
+    "model": "Xiaomi Watch S3",
+    "page": "https://www.mi.com/global/product/xiaomi-watch-s3/",
+    "image": "https://i02.appmifile.com/563_operatorx_operatorx_opx/18/11/2024/f8bb3a1bb9990d8d5dde34cdbc9b9af7.png"
+  },
+  "w4.png": {
+    "model": "Xiaomi Redmi Watch 4",
+    "page": "https://www.mi.com/global/product/redmi-watch-4/",
+    "image": "https://i02.appmifile.com/469_operatorx_operatorx_opx/18/11/2024/c46134380115ab289e4041d50095a364.png"
+  },
+  "w2.png": {
+    "model": "Xiaomi Watch 2",
+    "page": "https://www.mi.com/global/product/xiaomi-watch-2/",
+    "image": "https://i02.appmifile.com/43_operatorx_operatorx_opx/26/09/2024/965f51d57f39b11e7149bd0f23a7a231.png"
+  },
+  "gar.jpg": {
+    "model": "Garmin Venu 3",
+    "page": "https://www.garmin.com/en-US/p/873008",
+    "image": "https://res.garmin.com/en/products/010-02784-01/v/cf-lg.jpg"
+  },
+  "asus.jpg": {
+    "model": "Asus ZenBook 14",
+    "page": "https://www.asus.com/laptops/for-home/zenbook/asus-zenbook-14-oled-ux3405/",
+    "image": "https://dlcdnwebimgs.asus.com/gain/be67987f-28c5-40d9-aaa6-d14c3ef73839/"
+  },
+  "tv.jpg": {
+    "model": "LG OLED C4 65",
+    "page": "https://www.lg.com/us/tvs/lg-oled65c4pua-oled-4k-tv",
+    "image": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/87e0ad90-651b-465a-b778-cc5486ca0890/TV_OLED65C4PUA_gallery-01_5000x5000"
+  },
+  "major4.jpg": {
+    "model": "Marshall Major IV",
+    "page": "https://www.marshall.com/us/en/product/major-iv",
+    "image": "https://images.ctfassets.net/javen7msabdh/6MSnZ4pbrucgwSh4iyCXtl/ee1e31aff173572e432b60bc8c377c3f/major-iv-black-front-desktop-1.jpg"
+  },
+  "major5.jpg": {
+    "model": "Marshall Major V",
+    "page": "https://www.marshall.com/us/en/product/major-v",
+    "image": "https://images.ctfassets.net/javen7msabdh/4mfBJMWEJHwPaYPvR3wh2w/1552b5ec82d9c91eb481918f068ba98f/major-v-black-front-desktop-1.jpeg"
+  },
+  "bose.png": {
+    "model": "Bose QuietComfort Ultra",
+    "page": "https://www.bose.com/p/headphones/bose-quietcomfort-ultra-headphones/QCUH-HEADPHONEARN.html",
+    "image": "https://assets.bosecreative.com/transform/0030bb24-fa1a-4b4f-acd2-966244b3181b/QCUHLE24_PDP_GALLERY_SF_Sandstone_01_2400x1800?quality=90&io=width:816,height:667,transform:fit"
+  },
+  "marshall.jpg": {
+    "model": "Marshall Emberton II",
+    "page": "https://www.marshall.com/us/en/product/emberton-ii",
+    "image": "https://images.ctfassets.net/javen7msabdh/JC7uarI9Ndr7OmV3r1D0n/90253470635d356b544b19732dbdac91/emberton-ii-front_side-desktop-1.jpeg"
+  },
+  "nikon.jpg": {
+    "model": "Nikon Z5",
+    "page": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_5/",
+    "image": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_5/img/product_01_01.jpg"
+  },
+  "nikon2.jpg": {
+    "model": "Nikon Z50",
+    "page": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_50/",
+    "image": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_50/img/product_01_01.jpg"
+  },
+  "nikon3.jpg": {
+    "model": "Nikon Z6 II",
+    "page": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_6_2/",
+    "image": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_6_2/img/product_01_01.jpg"
+  },
+  "fuji.jpg": {
+    "model": "Fujifilm X-T5",
+    "page": "https://www.fujifilm-x.com/global/products/cameras/x-t5/",
+    "image": "https://fujifilm-x.b-cdn.net/wp-content/uploads/2022/10/koes_x-t5_thum.jpg"
+  },
+  "fuji2.jpg": {
+    "model": "Fujifilm X-S20",
+    "page": "https://www.fujifilm-x.com/global/products/cameras/x-s20/",
+    "image": "https://fujifilm-x.b-cdn.net/wp-content/uploads/2023/05/dwga_x-s20_thum.jpg"
+  },
+  "nike0.jpg": {
+    "model": "Nike Air Jordan 4 Retro \"Pink Thunder\" Women's Shoes",
+    "page": "https://www.nike.com/w/shoes-y7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/0b359648-9ee6-474f-b644-a09eb3454b62/WMNS+AIR+JORDAN+4+RETRO.png"
+  },
+  "nike5.jpg": {
+    "model": "Nike 24.7 Men's Boots",
+    "page": "https://www.nike.com/w/shoes-y7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/cec1226d-a386-467f-8bab-95b79c20f184/NIKE+24.7+BOOT.png"
+  },
+  "nike6.jpg": {
+    "model": "Nike 24.7 Women's Boots",
+    "page": "https://www.nike.com/w/shoes-y7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/c48ff6f1-1a73-4e15-86e5-ff59340926c0/W+NIKE+24.7+BOOT.png"
+  },
+  "nike8.jpg": {
+    "model": "Nike Air Force 1 Low Protro Men's Shoes",
+    "page": "https://www.nike.com/w/shoes-y7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/c20fd101-da60-4c0c-8c67-92d062d47761/AIR+FORCE+1+LOW+PROTRO.png"
+  },
+  "nike13.jpg": {
+    "model": "Nike Mind 001 Women's Pregame Mules",
+    "page": "https://www.nike.com/w/shoes-y7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/c10dad3d-6548-43e0-883c-bb145a97bced/W+NIKE+MIND+001.png"
+  },
+  "nike14.jpg": {
+    "model": "Nike P-6000 Men's Shoes",
+    "page": "https://www.nike.com/w/shoes-y7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/mcdrf7uxgwnem8l0sv0q/NIKE+P-6000.png"
+  },
+  "nike15.jpg": {
+    "model": "Nike V5 RNR Men's Shoes",
+    "page": "https://www.nike.com/w/shoes-y7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/3c21aaae-47b2-447c-87d5-2d75237442fc/NIKE+V5+RNR.png"
+  },
+  "nike16.jpg": {
+    "model": "Nike Jordan Franchise Slides",
+    "page": "https://www.nike.com/w/shoes-y7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/9d61194f-36de-48ea-b2b7-60b51e52b6e2/JORDAN+FRANCHISE+SLIDE.png"
+  },
+  "nike17.jpg": {
+    "model": "Nike Air Force 1 '07 Men's Shoes",
+    "page": "https://www.nike.com/w/shoes-y7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/e6da41fa-1be4-4ce5-b89c-22be4f1f02d4/AIR+FORCE+1+%2707.png"
+  },
+  "nike18.jpg": {
+    "model": "Nike Dunk Low Retro Men's Shoes",
+    "page": "https://www.nike.com/w/shoes-y7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/2990f85d-8844-4e5b-a222-31ed53a5a9d4/NIKE+DUNK+LOW+RETRO.png"
+  },
+  "nike19.jpg": {
+    "model": "Nike Calm 2.0 Men's Slides",
+    "page": "https://www.nike.com/w/shoes-y7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/540232d9-c4d9-464c-9877-05eb4d48fec8/NIKE+CALM+SLIDE+2.0.png"
+  },
+  "nike20.jpg": {
+    "model": "Nike Air Max 90 Men's Shoes",
+    "page": "https://www.nike.com/w/shoes-y7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b72ed14d-f0e6-4f26-89bc-5cf567f874ae/AIR+MAX+90.png"
+  },
+  "nike21.jpg": {
+    "model": "Nike Killshot 2 Leather Men's Shoes",
+    "page": "https://www.nike.com/w/shoes-y7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/4e0f6d2a-62c3-47c0-8272-57bde95ca6c8/KILLSHOT+2+LEATHER.png"
+  },
+  "nike22.jpg": {
+    "model": "Nike Zoom Vomero 5 Women's Shoes",
+    "page": "https://www.nike.com/w/shoes-y7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/525c15c8-ff31-4a90-b77f-259e4fecbc96/W+NIKE+ZOOM+VOMERO+5.png"
+  },
+  "nike23.jpg": {
+    "model": "Nike x Hyperice Hyperboot Shoes",
+    "page": "https://www.nike.com/w/shoes-y7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b58035e4-02b3-4432-bc58-4ab247ede73c/Hyperboot+by+Nike+x+Hyperice.png"
+  },
+  "nrun0.jpg": {
+    "model": "Nike Vomero 18 Men's Road Running Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/f69c63a4-6de5-4b55-828c-087462dcb063/NIKE+VOMERO+18+VIS.png"
+  },
+  "nrun1.jpg": {
+    "model": "Nike Vomero 18 Women's Road Running Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/01e3c9bd-b055-4c63-a4a1-7c2fce1d62c5/W+NIKE+VOMERO+18.png"
+  },
+  "nrun2.jpg": {
+    "model": "Nike Vomero Plus Men's Road Running Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/ab581537-fbd1-41c8-bded-200fa4f49db0/NIKE+VOMERO+PLUS.png"
+  },
+  "nrun3.jpg": {
+    "model": "Nike Vomero Plus Women's Road Running Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/4a1780ef-0bc7-456c-88d6-edbf33f39aa7/W+NIKE+VOMERO+PLUS.png"
+  },
+  "nrun4.jpg": {
+    "model": "Nike Pegasus Premium Men's Road Running Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/4dd15097-8235-4887-91be-474b3baf7591/NIKE+PEGASUS+PREMIUM.png"
+  },
+  "nrun5.jpg": {
+    "model": "Nike Pegasus Premium Women's Road Running Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/1c67f08b-e79a-4232-b23b-8c871914080b/W+NIKE+PEGASUS+PREMIUM.png"
+  },
+  "nrun6.jpg": {
+    "model": "Nike Pegasus 42 Men's Road Running Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/bd5eea2d-96be-4acc-91c3-7a6b7fd9b4f8/AIR+ZOOM+PEGASUS+42.png"
+  },
+  "nrun7.jpg": {
+    "model": "Nike Pegasus 42 Women's Road Running Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/3985f0d6-6eda-4d98-881b-4b655f1a2c73/W+NIKE+AIR+ZOOM+PEGASUS+42.png"
+  },
+  "nrun8.jpg": {
+    "model": "Nike Vomero Premium Men's Road Running Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/222c0f5e-a887-4f62-b7b2-5e7cc68f93c5/NIKE+VOMERO+PREMIUM+CM.png"
+  },
+  "nrun9.jpg": {
+    "model": "Nike Vomero Premium Women's Road Running Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/7c3f9092-8fac-44bd-99ea-7b91b250ffde/W+NIKE+VOMERO+PREMIUM.png"
+  },
+  "nrun10.jpg": {
+    "model": "Nike Pegasus Plus 2 Men's Road Running Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/cca493a3-6210-429e-b29c-eed910a50b74/NIKE+PEGASUS+PLUS+2.png"
+  },
+  "nrun11.jpg": {
+    "model": "Nike Pegasus Plus 2 Women's Road Running Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/91daf81f-e16f-4d92-a254-65501d4ee9ca/W+NIKE+PEGASUS+PLUS+2.png"
+  },
+  "nrun12.jpg": {
+    "model": "Nike Alphafly 4 Men's Road Racing Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/7abad782-87f0-479a-91d3-ee01e94e5682/AIR+ZOOM+ALPHAFLY+NEXT%25+4.png"
+  },
+  "nrun13.jpg": {
+    "model": "Nike Alphafly 4 Women's Road Racing Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d1496282-44e3-40d2-aa3b-8906330c2426/W+AIR+ZOOM+ALPHAFLY+NEXT%25+4.png"
+  },
+  "nrun14.jpg": {
+    "model": "Nike Apex Men's Road Racing Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/85b7e752-b772-464f-8ea9-ba88339329ce/NIKE+APEX.png"
+  },
+  "nrun16.jpg": {
+    "model": "Nike Alphafly 4 x Gyakusou Men's Road Racing Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/99c7d0c0-183d-4713-b9c8-e99ea60da826/AIR+ZOOM+ALPHAFLY+NEXT%25+4+SP.png"
+  },
+  "nrun18.jpg": {
+    "model": "Nike Structure Plus Men's Road Running Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/76885305-ce31-485d-bb1e-e80a33e6c23e/NIKE+STRUCTURE+PLUS.png"
+  },
+  "nrun19.jpg": {
+    "model": "Nike Structure Plus Women's Road Running Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/ce54064f-f642-4795-b6e6-8e7d957043af/WMNS+NIKE+STRUCTURE+PLUS.png"
+  },
+  "nrun20.jpg": {
+    "model": "Nike Structure 26 Men's Road Running Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/ee5ee645-f4c8-493c-b429-9185f2f12649/NIKE+STRUCTURE+26.png"
+  },
+  "nrun21.jpg": {
+    "model": "Nike Structure 26 Women's Road Running Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/365f3104-43af-4713-9911-ce56edaa8741/W+NIKE+STRUCTURE+26.png"
+  },
+  "nrun22.jpg": {
+    "model": "Nike Vaporfly 4 Men's Road Racing Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/81a49344-868f-48fb-b64e-6b9047034cc4/ZOOMX+VAPORFLY+NEXT%25+4+FK.png"
+  },
+  "nrun23.jpg": {
+    "model": "Nike Vaporfly 4 Women's Road Racing Shoes",
+    "page": "https://www.nike.com/w/running-shoes-37v7jzy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/ac1735d6-1443-40e8-8f57-5bb816da14e4/W+ZOOMX+VAPORFLY+NEXT%25+4.png"
+  },
+  "nwomen0.jpg": {
+    "model": "Nike V5 RNR Women's Shoes with Reflective Accents",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/de9c8ddc-f940-4e2e-9b68-27f721682544/W+NIKE+V5+RNR.png"
+  },
+  "nwomen1.jpg": {
+    "model": "Nike Waffle Debut Women's Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/be797e80-3338-4448-9fef-4aaf9fc8d104/WMNS+NIKE+WAFFLE+DEBUT.png"
+  },
+  "nwomen2.jpg": {
+    "model": "Nike Air Max 90 Women's Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/7507a103-d179-402a-99a2-d4c6d4255055/WMNS+AIR+MAX+90.png"
+  },
+  "nwomen3.jpg": {
+    "model": "Nike Lahar Low Women's Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/64463365-bb4e-4aa9-bfee-5400e094d332/W+NIKE+LAHAR+LOW.png"
+  },
+  "nwomen4.jpg": {
+    "model": "Nike Air More Uptempo Women's Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/4726cc1e-49a3-41f5-80d0-6ac4b0d45b36/W+AIR+MORE+UPTEMPO.png"
+  },
+  "nwomen5.jpg": {
+    "model": "Nike Air Force 1 '07 SE Premium+ Women's Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/16b33aa0-6b7b-43d5-b6fc-7cfd15d37781/W+AIR+FORCE+1+%2707+SE+PREM%2B.png"
+  },
+  "nwomen6.jpg": {
+    "model": "Nike Metcon 10 Women's Training Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/57cae0a7-9bd0-47a4-9d31-26e748c4bbd7/W+NIKE+METCON+10.png"
+  },
+  "nwomen7.jpg": {
+    "model": "Nike Vapor Pro 3 Women's Hard Court Tennis Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/de8adf6d-7510-419e-b136-de55e336ed32/W+ZOOM+VAPOR+PRO+3+HC.png"
+  },
+  "nwomen8.jpg": {
+    "model": "Nike Vapor 12 Women's Hard Court Tennis Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/6ec4e5c0-1d78-47a4-bf0d-5e42c5386890/W+ZOOM+VAPOR+12+HC.png"
+  },
+  "nwomen9.jpg": {
+    "model": "Nike NikeCourt Lite 4 Women's Hardcourt Tennis Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/a4508496-8bd4-413d-8f69-02d78db57877/W+NIKE+COURT+LITE+4+HC.png"
+  },
+  "nwomen10.jpg": {
+    "model": "Nike TC 7900 Women's Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/9c78e4e6-f31b-4479-be66-f2fa71e157e3/W+NIKE+TC+7900.png"
+  },
+  "nwomen11.jpg": {
+    "model": "Nike Court Vision Low Premium Women's Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/9fcf7da5-d391-44b0-b882-31c258f6e3e3/W+NIKE+COURT+VISION+LO+PRM.png"
+  },
+  "nwomen13.jpg": {
+    "model": "Nike Shox Z Patent Leather Women's Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/713c6d41-c2a2-4b15-8672-870a8c322962/W+NIKE+SHOX+Z+PRM.png"
+  },
+  "nwomen14.jpg": {
+    "model": "Nike Air Rift Women's Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/bba92850-afd0-4a70-b77a-be446a6bd7e1/WMNS+NIKE+AIR+RIFT.png"
+  },
+  "nwomen15.jpg": {
+    "model": "Nike Air Rift Premium Women's Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/3d261f4c-04fb-4544-9cba-3af8ce0997e2/WMNS+NIKE+AIR+RIFT+PRM.png"
+  },
+  "nwomen16.jpg": {
+    "model": "Nike Shox Z Calistra Women's Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/24937291-7fd6-488a-acb5-5602be548a95/W+NIKE+SHOX+Z+CALISTRA.png"
+  },
+  "nwomen19.jpg": {
+    "model": "Nike Pegasus 42 \"Keely Hodgkinson\" Women's Road Running Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b0d21df0-fa0b-443f-9ad9-52d9dc2b726d/W+AIR+ZOOM+PEGASUS+42+KH.png"
+  },
+  "nwomen20.jpg": {
+    "model": "Nike Air Jordan 1 Low Women's Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/2f179002-6641-405e-86c2-b947fc745525/WMNS+AIR+JORDAN+1+LOW.png"
+  },
+  "nwomen21.jpg": {
+    "model": "Nike Dunk Low SE \"Gloss\" Women's Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/a4d5cab7-dad0-4cc1-bfd3-1a9234c9e4aa/WMNS+NIKE+DUNK+LOW+SE+STREET1.png"
+  },
+  "nwomen22.jpg": {
+    "model": "Nike Air Max Moto 2K Women's Shoes with Reflective Accents",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/5e2d0b01-68b9-4f88-b1ee-7ceb632ca219/W+NIKE+AIR+MAX+MOTO+2K.png"
+  },
+  "nwomen23.jpg": {
+    "model": "Nike Free Metcon 7 Women's Training Shoes",
+    "page": "https://www.nike.com/w/womens-shoes-5e1x6zy7ok",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/854ec6ec-9a59-4659-833f-c7d93089e0c9/W+NIKE+FREE+METCON+7.png"
+  },
+  "puma0.jpg": {
+    "model": "Puma Speedcat OG Men's Sneakers, PUMA Black-PUMA White",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/398846/01/sv01/fnd/PNA/fmt/png/Speedcat-OG-Men's-Sneakers"
+  },
+  "puma1.jpg": {
+    "model": "Puma Speedcat OG Men's Sneakers, Haute Coffee-Frosted Ivory",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/398846/31/sv01/fnd/PNA/fmt/png/Speedcat-OG-Men's-Sneakers"
+  },
+  "puma2.jpg": {
+    "model": "Puma Speedcat OG Men's Sneakers, New Navy-Warm White",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/398846/38/sv01/fnd/PNA/fmt/png/Speedcat-OG-Men's-Sneakers"
+  },
+  "puma3.jpg": {
+    "model": "Puma Speedcat OG Men's Sneakers, For All Time Red-PUMA White",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/398846/02/sv01/fnd/PNA/fmt/png/Speedcat-OG-Men's-Sneakers"
+  },
+  "puma4.jpg": {
+    "model": "Puma Suede Classic Men's Sneakers, PUMA Black-PUMA White",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/399781/01/sv01/fnd/PNA/fmt/png/Suede-Classic-Men's-Sneakers"
+  },
+  "puma5.jpg": {
+    "model": "Puma Speedcat OG Men's Sneakers, Pelé Yellow-PUMA Black",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/398846/19/sv01/fnd/PNA/fmt/png/Speedcat-OG-Men's-Sneakers"
+  },
+  "puma6.jpg": {
+    "model": "Puma Deviate NITRO™ Elite 4 Represent Men's Road Running Shoes, Alpine Snow-PUMA Black",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/315048/01/sv01/fnd/PNA/fmt/png/Deviate-NITRO™-Elite-4-Represent-Men's-Road-Running-Shoes"
+  },
+  "puma7.jpg": {
+    "model": "Puma x OMEGA PSI PHI FRATERNITY, INC. Suede Unisex Sneakers, Dark Purple-Vibrant Gold",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/410350/01/sv01/fnd/PNA/fmt/png/PUMA-x-OMEGA-PSI-PHI-FRATERNITY,-INC.-Suede-Unisex-Sneakers"
+  },
+  "puma8.jpg": {
+    "model": "Puma x STRANGER THINGS MB.06 Men's Basketball Shoes, Pale Plum-Purple Charcoal",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/313625/01/sv01/fnd/PNA/fmt/png/PUMA-x-STRANGER-THINGS-MB.06-Men's-Basketball-Shoes"
+  },
+  "puma9.jpg": {
+    "model": "Puma x HYROX Deviate NITRO™ Elite 4 Men's Training Shoes, PUMA White-PUMA Black",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/314156/03/sv01/fnd/PNA/fmt/png/PUMA-x-HYROX-Deviate-NITRO™-Elite-4-Men's-Training-Shoes"
+  },
+  "puma10.jpg": {
+    "model": "Puma Suede Classic Men's Sneakers, Haute Coffee-PUMA White",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/399781/41/sv01/fnd/PNA/fmt/png/Suede-Classic-Men's-Sneakers"
+  },
+  "puma11.jpg": {
+    "model": "Puma A$AP ROCKY x PUMA Straycat V6 Men's Sneakers, PUMA Black-PUMA Black",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/406724/03/sv01/fnd/PNA/fmt/png/A$AP-ROCKY-x-PUMA-Straycat-V6-Men's-Sneakers"
+  },
+  "puma12.jpg": {
+    "model": "Puma Suede Classic Men's Sneakers, PUMA Navy-PUMA White",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/399781/03/sv01/fnd/PNA/fmt/png/Suede-Classic-Men's-Sneakers"
+  },
+  "puma13.jpg": {
+    "model": "Puma x OMEGA PSI PHI FRATERNITY, INC. Leadcat 2.0 Unisex Slides, Dark Purple-Vibrant Gold",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/410359/01/sv01/fnd/PNA/fmt/png/PUMA-x-OMEGA-PSI-PHI-FRATERNITY,-INC.-Leadcat-2.0-Unisex-Slides"
+  },
+  "puma14.jpg": {
+    "model": "Puma x HYROX Deviate NITRO™ Elite 4 Men's Training Shoes, Pure Pink-Electric Orchid-Deep Plum",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/312959/01/sv01/fnd/PNA/fmt/png/PUMA-x-HYROX-Deviate-NITRO™-Elite-4-Men's-Training-Shoes"
+  },
+  "puma15.jpg": {
+    "model": "Puma HALI 2 Thermal Vision Men's Basketball Shoes, Royal Extra-Pelé Yellow",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/314854/01/sv01/fnd/PNA/fmt/png/HALI-2-Thermal-Vision-Men's-Basketball-Shoes"
+  },
+  "puma16.jpg": {
+    "model": "Puma x HYROX Deviate NITRO™ Elite 4 Men's Training Shoes, Intense Mint-Light Lavender",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/314156/01/sv01/fnd/PNA/fmt/png/PUMA-x-HYROX-Deviate-NITRO™-Elite-4-Men's-Training-Shoes"
+  },
+  "puma17.jpg": {
+    "model": "Puma x PHI BETA SIGMA FRATERNITY, INC. Leadcat 2.0 Unisex Slides, Festival Blue-PUMA White",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/410361/01/sv01/fnd/PNA/fmt/png/PUMA-x-PHI-BETA-SIGMA-FRATERNITY,-INC.-Leadcat-2.0-Unisex-Slides"
+  },
+  "puma18.jpg": {
+    "model": "Puma x HYROX Deviate NITRO™ Elite 4 Men's Training Shoes, PUMA Black-Vibrant Yellow",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/314156/02/sv01/fnd/PNA/fmt/png/PUMA-x-HYROX-Deviate-NITRO™-Elite-4-Men's-Training-Shoes"
+  },
+  "puma19.jpg": {
+    "model": "Puma Palermo Leather Men's Sneakers, PUMA White-Vapor Gray-Gum",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/396464/01/sv01/fnd/PNA/fmt/png/Palermo-Leather-Men's-Sneakers"
+  },
+  "puma20.jpg": {
+    "model": "Puma Suede Classic Men's Sneakers, For All Time Red-PUMA White",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/399781/02/sv01/fnd/PNA/fmt/png/Suede-Classic-Men's-Sneakers"
+  },
+  "puma21.jpg": {
+    "model": "Puma x ZETA PHI BETA SORORITY, INC. Leadcat 2.0 Unisex Slides, Festival Blue-PUMA White",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/410362/01/sv01/fnd/PNA/fmt/png/PUMA-x-ZETA-PHI-BETA-SORORITY,-INC.-Leadcat-2.0-Unisex-Slides"
+  },
+  "puma22.jpg": {
+    "model": "Puma x KAPPA ALPHA PSI FRATERNITY, INC. Leadcat 2.0 Unisex Slides, Racing Red-PUMA White",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/410358/01/sv01/fnd/PNA/fmt/png/PUMA-x-KAPPA-ALPHA-PSI-FRATERNITY,-INC.-Leadcat-2.0-Unisex-Slides"
+  },
+  "puma23.jpg": {
+    "model": "Puma Speedcat OG Men's Sneakers, Cinnabar-Gum",
+    "page": "https://us.puma.com/us/en/men/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/398846/98/sv01/fnd/PNA/fmt/png/Speedcat-OG-Men's-Sneakers"
+  },
+  "pwomen0.jpg": {
+    "model": "Puma Speedcat Wedge Women's Sneakers, Totally Taupe-Chocolate",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/407878/01/sv01/fnd/PNA/fmt/png/Speedcat-Wedge-Women's-Sneakers"
+  },
+  "pwomen1.jpg": {
+    "model": "Puma Speedcat Wedge OG Women's Sneakers, PUMA Black-PUMA White",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/408119/01/sv01/fnd/PNA/fmt/png/Speedcat-Wedge-OG-Women's-Sneakers"
+  },
+  "pwomen2.jpg": {
+    "model": "Puma Speedcat Ballet Metallic Women's Sneakers, PUMA Silver-PUMA White",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/401581/01/sv01/fnd/PNA/fmt/png/Speedcat-Ballet-Metallic-Women's-Sneakers"
+  },
+  "pwomen3.jpg": {
+    "model": "Puma Speedcat Ballet Suede Women's Sneakers, PUMA Black-Mauve Mist",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/401287/02/sv01/fnd/PNA/fmt/png/Speedcat-Ballet-Suede-Women's-Sneakers"
+  },
+  "pwomen4.jpg": {
+    "model": "Puma H-Street OG Women's Sneakers, Frosted Ivory-PUMA Silver",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/405423/05/sv01/fnd/PNA/fmt/png/H-Street-OG-Women's-Sneakers"
+  },
+  "pwomen5.jpg": {
+    "model": "Puma H-Street Ballet Women's Sneakers, Warm White-PUMA Silver",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/407820/02/sv01/fnd/PNA/fmt/png/H-Street-Ballet-Women's-Sneakers"
+  },
+  "pwomen6.jpg": {
+    "model": "Puma H-Street OG Women's Sneakers, PUMA Black-PUMA Silver",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/405423/02/sv01/fnd/PNA/fmt/png/H-Street-OG-Women's-Sneakers"
+  },
+  "pwomen7.jpg": {
+    "model": "Puma H-Street OG Women's Sneakers, Powder Pink-PUMA Silver",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/405423/26/sv01/fnd/PNA/fmt/png/H-Street-OG-Women's-Sneakers"
+  },
+  "pwomen8.jpg": {
+    "model": "Puma Palermo Dress-Up Women's Sneakers, Cashew Brown-Gum",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/407657/02/sv01/fnd/PNA/fmt/png/Palermo-Dress-Up-Women's-Sneakers"
+  },
+  "pwomen9.jpg": {
+    "model": "Puma Palermo Women's Sneakers, Mauve Glow-Matte Bronze",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/397643/70/sv01/fnd/PNA/fmt/png/Palermo-Women's-Sneakers"
+  },
+  "pwomen10.jpg": {
+    "model": "Puma Speedcat Ballet Suede Women's Sneakers, PUMA Black-PUMA White-Warm White",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/401287/06/sv01/fnd/PNA/fmt/png/Speedcat-Ballet-Suede-Women's-Sneakers"
+  },
+  "pwomen11.jpg": {
+    "model": "Puma Speedcat OG Women's Sneakers, PUMA Black-PUMA White",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/400986/01/sv01/fnd/PNA/fmt/png/Speedcat-OG-Women's-Sneakers"
+  },
+  "pwomen12.jpg": {
+    "model": "Puma Speedcat OG Women's Sneakers, For All Time Red-PUMA White",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/400986/02/sv01/fnd/PNA/fmt/png/Speedcat-OG-Women's-Sneakers"
+  },
+  "pwomen13.jpg": {
+    "model": "Puma Speedcat OG Women's Sneakers, Haute Coffee-Frosted Ivory",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/400986/31/sv01/fnd/PNA/fmt/png/Speedcat-OG-Women's-Sneakers"
+  },
+  "pwomen14.jpg": {
+    "model": "Puma x HYROX Deviate NITRO™ Elite 4 Women's Training Shoes, Pure Pink-Electric Orchid-Deep Plum",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/312960/01/sv01/fnd/PNA/fmt/png/PUMA-x-HYROX-Deviate-NITRO™-Elite-4-Women's-Training-Shoes"
+  },
+  "pwomen15.jpg": {
+    "model": "Puma x HYROX Deviate NITRO™ Elite 4 Women's Training&nbsp;Shoes, Intense Mint-Light Lavender",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/314157/01/sv01/fnd/PNA/fmt/png/PUMA-x-HYROX-Deviate-NITRO™-Elite-4-Women's-Training&nbsp;Shoes"
+  },
+  "pwomen16.jpg": {
+    "model": "Puma evoSPEED NITRO™ Elite Unisex Triple Jump Spikes, Poison Pink-Sun Stream-PUMA Black",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/313746/01/sv01/fnd/PNA/fmt/png/evoSPEED-NITRO™-Elite-Unisex-Triple-Jump-Spikes"
+  },
+  "pwomen17.jpg": {
+    "model": "Puma x HYROX Deviate NITRO™ 4 Women's Training&nbsp;Shoes, Intense Mint-Light Lavender",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/314154/01/sv01/fnd/PNA/fmt/png/PUMA-x-HYROX-Deviate-NITRO™-4-Women's-Training&nbsp;Shoes"
+  },
+  "pwomen18.jpg": {
+    "model": "Puma Speedcat Ballet Women's Sneakers, PUMA Black",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/406144/01/sv01/fnd/PNA/fmt/png/Speedcat-Ballet-Women's-Sneakers"
+  },
+  "pwomen19.jpg": {
+    "model": "Puma Speedcat OG Women's Sneakers, Whisp Of Pink-PUMA White",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/400986/04/sv01/fnd/PNA/fmt/png/Speedcat-OG-Women's-Sneakers"
+  },
+  "pwomen20.jpg": {
+    "model": "Puma Mostro Flex Mesh Women's Sneakers, PUMA Black",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/403214/01/sv01/fnd/PNA/fmt/png/Mostro-Flex-Mesh-Women's-Sneakers"
+  },
+  "pwomen21.jpg": {
+    "model": "Puma Mostro Fey Leather Women's Sneakers, PUMA White",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/405405/02/sv01/fnd/PNA/fmt/png/Mostro-Fey-Leather-Women's-Sneakers"
+  },
+  "pwomen22.jpg": {
+    "model": "Puma Mostro Fey Launch Women's Ballet Sneakers, Dark Amethyst-PUMA Black",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/403366/02/sv01/fnd/PNA/fmt/png/Mostro-Fey-Launch-Women's-Ballet-Sneakers"
+  },
+  "pwomen23.jpg": {
+    "model": "Puma Speedcat Ballet Suede Women's Sneakers, For All Time Red-PUMA White-PUMA Black",
+    "page": "https://us.puma.com/us/en/women/shoes",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/401287/07/sv01/fnd/PNA/fmt/png/Speedcat-Ballet-Suede-Women's-Sneakers"
+  },
+  "ncloth12.jpg": {
+    "model": "Nike Solo Fleece Men's Crew-Neck Sweatshirt",
+    "page": "https://www.nike.com/w/mens-hoodies-pullovers-6riveznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/485dceae-8137-49a4-9e6a-75acb3415e84/M+NK+SOLO+BB+LS+CREW+DSTITCH.png"
+  },
+  "ncloth13.jpg": {
+    "model": "Nike Solo Fleece Men's Pullover Hoodie",
+    "page": "https://www.nike.com/w/mens-hoodies-pullovers-6riveznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/6ee69b44-1ae3-4a4e-bdd4-0e663f63ead4/M+NK+SOLO+BB+PO+HD+DSTITCH.png"
+  },
+  "ncloth18.jpg": {
+    "model": "Nike Air Men's Fleece Pullover Hoodie",
+    "page": "https://www.nike.com/w/mens-hoodies-pullovers-6riveznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/eb54bc4d-c463-4bec-afd5-c7c45092e73d/M+NK+AIR+PO+HDY.png"
+  },
+  "ncloth20.jpg": {
+    "model": "Nike Tech Men's Fleece Quarter-Zip Top",
+    "page": "https://www.nike.com/w/mens-hoodies-pullovers-6riveznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/f102f969-1130-4e1e-b06d-0344f5a40f2c/M+NK+TECH+FLC+QZ+TOP+EXT.png"
+  },
+  "ncloth21.jpg": {
+    "model": "Nike Solo Swoosh Men's Pullover Hoodie",
+    "page": "https://www.nike.com/w/mens-hoodies-pullovers-6riveznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/78471f46-cae9-4c98-b65d-d9a00b99c47f/M+NL+SOLO+SWSH+BB+PO+HOODIE.png"
+  },
+  "ncloth22.jpg": {
+    "model": "Nike Tech Boreas Men's Therma-FIT Full-Zip Hoodie",
+    "page": "https://www.nike.com/w/mens-hoodies-pullovers-6riveznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/2088d61a-1c48-4568-9cf9-08627f094c21/M+NK+TCH+TF+BOREAS+FZ+HOODIE.png"
+  },
+  "ncloth23.jpg": {
+    "model": "Nike Tech Men's Full-Zip Fleece Windrunner Hoodie",
+    "page": "https://www.nike.com/w/mens-hoodies-pullovers-6riveznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/567f46e6-1b88-48ef-ad29-4a3512a0b585/M+NK+TCH+FLC+WR+FZ+JKT+KNIGHT.png"
+  },
+  "ncloth24.jpg": {
+    "model": "Nike Sportswear Club Men's Full-Zip Fleece Hoodie",
+    "page": "https://www.nike.com/w/mens-hoodies-pullovers-6riveznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/c398a8c3-bd82-44ae-85f0-e323dc2e147d/M+NK+CLUB+BB+FZ+HOODIE+WAFFLE.png"
+  },
+  "ncloth26.jpg": {
+    "model": "Nike Sportswear Club Men's 1/2-Zip Fleece Top",
+    "page": "https://www.nike.com/w/mens-hoodies-pullovers-6riveznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/5e132458-ddb9-4ab3-8376-8dd73e05d994/M+NK+CLUB+BB+HZ+TOP.png"
+  },
+  "ncloth27.jpg": {
+    "model": "Nike Sportswear Club Fleece Pullover Hoodie",
+    "page": "https://www.nike.com/w/mens-hoodies-pullovers-6riveznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/1836a600-1c9f-451f-a800-8e80f74243ed/M+NSW+CLUB+HOODIE+PO+BB.png"
+  },
+  "ncloth28.jpg": {
+    "model": "Nike Tech Men's Fleece Loose Fit Crew",
+    "page": "https://www.nike.com/w/mens-hoodies-pullovers-6riveznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/8968e343-77c6-41fe-8324-7f72ba5dcb53/M+NK+TCH+FLC+CREW.png"
+  },
+  "ncloth31.jpg": {
+    "model": "Nike Sportswear Club Men's Half-Zip Top",
+    "page": "https://www.nike.com/w/mens-hoodies-pullovers-6riveznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/57fbb0b9-ce35-4340-b202-c1ddb9b97c46/M+NK+CLUB+WNTRZD+AOP+HZ+WP.png"
+  },
+  "ncloth32.jpg": {
+    "model": "Nike Solo Fleece Men's Loose Full-Zip Hoodie",
+    "page": "https://www.nike.com/w/mens-hoodies-pullovers-6riveznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/25f7a13a-c748-45f7-b03b-9ff9b124dfc9/M+NK+SOLO+BB+FZ+HOODIE+GFX.png"
+  },
+  "ncloth34.jpg": {
+    "model": "Nike Sportswear Club Men's Fleece Hoodie",
+    "page": "https://www.nike.com/w/mens-hoodies-pullovers-6riveznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/4e0a913d-0c14-4b9a-9c03-3832476806f9/M+NK+CLUB+BB+HOODIE+CTB.png"
+  },
+  "ncloth35.jpg": {
+    "model": "Nike Club Men's Pullover Fleece Hoodie",
+    "page": "https://www.nike.com/w/mens-hoodies-pullovers-6riveznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/058ea263-4c74-41f8-b9dc-83a9e03fa569/M+NK+CLUB+BB+PO+HOODIE.png"
+  },
+  "nbag0.jpg": {
+    "model": "Nike Brasilia Training Duffel Bag (Medium, 60L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/ce10609c-bed0-4467-b417-1cfe38aa4382/NK+BRSLA+M+DUFF+-+X.png"
+  },
+  "nbag1.jpg": {
+    "model": "Nike Brasilia Backpack (Extra Large, 30L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/ddfce2bd-c930-4827-8fdc-67771ac249b4/NK+BRSLA+XL+BKPK+-+X.png"
+  },
+  "nbag2.jpg": {
+    "model": "Nike (M) Convertible Diaper Bag 2.0 (Maternity) (25L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/f095cc4c-d6b6-4418-8bdb-6adf2198f626/W+NK+M+BKPK+-+2.0.png"
+  },
+  "nbag3.jpg": {
+    "model": "Nike Puffle 2.0 Mini Backpack (9L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b4a2292e-2160-4583-8483-9e5c5955ecf2/NK+NSW+PUFFLE+MINI+BKPK+2.0.png"
+  },
+  "nbag4.jpg": {
+    "model": "Nike Varsity Elite Backpack (32L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/fee5379d-a3ff-46d0-a3cb-cd6b85425ef4/NK+VARSITY+ELITE+BKPK.png"
+  },
+  "nbag5.jpg": {
+    "model": "Nike Aura Crescent Crossbody Bag (11L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/f1aa2e5e-683d-4c9b-a468-8f6ad9588705/NK+AURA+L+CRESCENT+CROSSBODY.png"
+  },
+  "nbag8.jpg": {
+    "model": "Nike Puffle 3.0 Tote (30L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/a6ce4778-6e71-429d-aca5-3fe978ace03d/NK+NSW+PUFFLE+TOTE+3.0.png"
+  },
+  "nbag9.jpg": {
+    "model": "Nike Puffle 2.0 Tiny Tote (3L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/c5392986-ca2d-4405-9aa1-9236d8a4a7cc/NK+NSW+PUFFLE+TINY+TOTE+2.0.png"
+  },
+  "nbag10.jpg": {
+    "model": "Nike Heritage Eugene 2.0 Winterized Backpack (20L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/c0a4b6a8-f83f-4e53-854d-03104d76329f/NK+HERTGE+EUGENE+WNTRD+BPK+2.0.png"
+  },
+  "nbag11.jpg": {
+    "model": "Nike Heritage 2.0 Backpack (23L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/25795d60-1bed-4dd4-999d-dd29862e83ee/NK+HERITGE+BKPK+2.0CLRBLK-METL.png"
+  },
+  "nbag12.jpg": {
+    "model": "Nike Clash Mini Barrel Bag (3L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/9ca72726-a955-4b3c-bab7-9f710c0aed35/NK+CLASH+MINI+BARREL+BAG-METL.png"
+  },
+  "nbag13.jpg": {
+    "model": "Nike Diamond Duffel Bag (72L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/040108e6-790f-4e30-9eda-8b94f7e9f13d/NIKE+DIAMOND+DUFFEL.png"
+  },
+  "nbag15.jpg": {
+    "model": "Nike Utility Power 2.0 Duffel Bag (Medium, 51L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/1fdce1db-6797-4dfb-86c8-45f31d639b37/NK+UTILITY+M+POWER+DUFF+-+2.0.png"
+  },
+  "nbag16.jpg": {
+    "model": "Nike Brasilia Training Duffel Bag (Small, 40L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/8447ce0a-4fe3-4112-ae1a-3dbe438f7f5c/NK+BRSLA+S+DUFF+-+X.png"
+  },
+  "nbag17.jpg": {
+    "model": "Nike Sportswear Commute Backpack (25L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/8d2470d3-676b-470e-bda9-0e30770aec9c/NK+NSW+COMMUTE+BKPK.png"
+  },
+  "nbag18.jpg": {
+    "model": "Nike Commute Tote Bag (20L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/cb75f75c-7c0a-467a-811f-919d786424fa/NK+NSW+COMMUTE+TOTE.png"
+  },
+  "nbag19.jpg": {
+    "model": "Nike Varsity Elite x LEGO® Collection Backpack (32L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/bd6b0ec2-ee4b-4e95-b90f-9231303b33ff/NK+VARSITY+ELITE+BKPK+-+PRJCT.png"
+  },
+  "nbag20.jpg": {
+    "model": "Nike ACG DAYMAX Crossbody Bag (3L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/95d5f0fe-9604-4988-aec9-b9010f59cd46/ACG+DAYMAX+CROSSBODY.png"
+  },
+  "nbag21.jpg": {
+    "model": "Nike NikeSKIMS Women's Mini Tote Bag",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/51c756a7-c29a-41d3-bd52-ff7c23b1b24b/NIKESKIMS+MINI+SHOULDER+BAG.png"
+  },
+  "nbag22.jpg": {
+    "model": "Nike NikeSKIMS Women's Puffer Gym Bag",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/14206a06-27c5-4e33-bb6c-c953d253b391/NIKESKIMS+PUFFER+GYM+BAG.png"
+  },
+  "nbag23.jpg": {
+    "model": "Nike Gym Club Training Duffel Bag (24L)",
+    "page": "https://www.nike.com/w/bags-backpacks-9xy71",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/de82bc07-d19d-476f-9334-8388e11337c0/W+NK+GYM+CLUB+-+RETRO.png"
+  },
+  "njack10.jpg": {
+    "model": "Nike Air Men's Varsity Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/7a450460-b5d2-4dcf-bd2d-f9fbf92f70f6/M+NIKE+AIR+VARSITY+JKT+CSPORT.png"
+  },
+  "njack11.jpg": {
+    "model": "Nike Tech Men's Loose Fleece Full-Zip Windrunner Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/036a9a94-0b57-4e3d-b8cd-ae8e4d9217b3/M+NK+TCH+FLC+WR+JKT+MM.png"
+  },
+  "njack12.jpg": {
+    "model": "Nike Club Men's Winterized Fleece Full-Zip Vest",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/53c0ba2e-9f7f-4f6d-9c2a-2a03cca50fb0/M+NK+CLUB+WNTR+FZ+VEST+AOP+TL.png"
+  },
+  "njack13.jpg": {
+    "model": "Nike Tech Men's Therma-FIT Loose Shori Knit Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/26d1f126-61a2-414e-b950-a25679c127ee/M+NK+TCH+TF+SHORI+DWR+JACKET.png"
+  },
+  "njack15.jpg": {
+    "model": "Nike Windrunner PrimaLoft® Men's Storm-FIT ADV Vest",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b6934f88-234d-49e9-bcfd-6cbfbcab0a97/M+NK+WR+VEST+CLASSIC+EXPRESS.png"
+  },
+  "njack16.jpg": {
+    "model": "Nike ACG Lava Flow Men's Therma-FIT ADV Vest",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/710b7084-9afe-40a9-a4b7-d67c2a63a85b/M+ACG+TFADV+LAVA+FLOW+VEST+AOP.png"
+  },
+  "njack17.jpg": {
+    "model": "Nike ACG Wolf Tree Full-Zip Printed Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/5ba9b6b9-4bec-45d6-9797-b8236530d511/U+ACG+WOLF+TREE+FZ+AOP.png"
+  },
+  "njack18.jpg": {
+    "model": "Nike Tech SF3 Men's Storm-FIT ADV Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/dfa3de44-83cf-46be-a755-87f6dc54dadb/M+NK+TCH+SFADV+DRY+CITY+JKT.png"
+  },
+  "njack19.jpg": {
+    "model": "Nike Tech Men's Loose Reflective Full-Zip Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/3e9817c4-6a31-4ca7-98bd-3654f141fb14/M+NK+TCH+ALPHA+RFLC+DYE+FZ+JKT.png"
+  },
+  "njack20.jpg": {
+    "model": "Nike Sportswear PrimaLoft® Men's Therma-FIT Loose Puffer Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/da6f6644-f223-49d8-a946-331d2064a0e8/M+NK+ACCESS+FILLED+PUFFER.png"
+  },
+  "njack21.jpg": {
+    "model": "Nike Windrunner Men's Lightweight Down Microchannel Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d50d302b-5c15-4229-afd3-1f7058b35a0a/M+NK+WR+LTWT+FL+MCRO+CHNL+JKT.png"
+  },
+  "njack22.jpg": {
+    "model": "Nike Sportswear Club Men's Therma-FIT Down Puffer Vest",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/ec859a60-5fa0-48a2-85bd-475b9fbe74d4/M+NK+TF+CLUB+PUFFER+VEST+650.png"
+  },
+  "njack23.jpg": {
+    "model": "Nike Sportswear Club Men's Therma-FIT Down Puffer Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/6f53baf3-8961-454e-be8b-d52f2f1e646c/M+NK+TF+CLUB+PUFFER+JACKET+650.png"
+  },
+  "njack24.jpg": {
+    "model": "Nike Club Men's Therma-FIT Down Loose Puffer Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/2bc2e693-895c-42f2-a4e4-66adeccb23b2/M+NK+CLUB+NOVELTY+PUFFER+3.png"
+  },
+  "njack25.jpg": {
+    "model": "Nike Club Men's Campus Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b33511db-ebfc-46a6-84b4-2a8e5d57cbac/M+NK+CLUB+CAMPUS+JKT+NCC.png"
+  },
+  "njack26.jpg": {
+    "model": "Nike Club Men's Corduroy Coaches Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/6e38dc52-d146-444c-b097-5f46e10c690b/M+NK+CLUB+CORD+COACHES+JKT+NCC.png"
+  },
+  "njack28.jpg": {
+    "model": "Nike Tech Men's Shori Knit Full-Zip Windrunner Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/5e36fa7a-fdb4-4515-a1c2-4b96dbf51a53/M+NK+TECH+SHORI+KNIT+WR+FZ+JKT.png"
+  },
+  "njack29.jpg": {
+    "model": "Nike Air Men's Windrunner Track Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b2f596a8-5ed4-4015-b5fa-5f4b3e3d6f49/M+NK+AIR+WR+TRK+JKT.png"
+  },
+  "njack30.jpg": {
+    "model": "Nike Windrunner PrimaLoft® Men's Storm-FIT ADV Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/c38e9cb9-38fd-49f5-bf0b-8b4b9d8b220f/M+NK+WR+JKT+CLASSIC+EXPRESSS.png"
+  },
+  "njack31.jpg": {
+    "model": "Nike Project F.R.O.G. Men's Fuzzy Loose Full-Zip Hooded Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/eed7b640-13f6-45e1-8fac-be6a9a5f3582/M+NK+PF+FUZZY+FZ+HD+JACKET.png"
+  },
+  "njack32.jpg": {
+    "model": "Nike Club Men's Therma-FIT Vest",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/40c6bdec-0512-4469-9ee8-36340689ef3c/M+NK+CLUB+FLC+WNTR+VEST.png"
+  },
+  "njack33.jpg": {
+    "model": "Nike Sportswear Club Men's Roscoe Full-Zip Jacket",
+    "page": "https://www.nike.com/w/mens-jackets-vests-50r7yznik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/43a664f6-7db0-42f9-a6e1-b3b59344042f/M+NK+CLUB+ROSCOE+FZ+JKT.png"
+  },
+  "ntee9.jpg": {
+    "model": "Nike Men's Loose Golf T-Shirt",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d4d5335d-aa6d-40a5-84b1-6f78f57f04e1/M+NK+TEE+LSE+GOLF+OC+HO26.png"
+  },
+  "ntee10.jpg": {
+    "model": "Nike Sportswear Men's Loose T-Shirt",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/87c34228-1639-46ba-a4fc-b4797fad54f4/M+NSW+TEE+LSE+SANTA+T30.png"
+  },
+  "ntee11.jpg": {
+    "model": "Nike Sportswear Men's T-Shirt",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/3c524886-d62a-41d9-9333-ccf68bcd6b38/M+NSW+TEE+STD+NKEHLDY+T30.png"
+  },
+  "ntee12.jpg": {
+    "model": "Nike Sportswear \"Scottie Pippen\" Men's T-Shirt",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/2abc0c7d-207e-40d9-800c-0b8e26bce1db/M+NSW+TEE+STD+ARTMPO+T30.png"
+  },
+  "ntee13.jpg": {
+    "model": "Nike Peak Men's Basketball T-Shirt",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/aa5a7464-1aa9-4ff6-8fe9-a76090f15b04/M+NK+TEE+M90+SMMT+DUNKVAULT.png"
+  },
+  "ntee14.jpg": {
+    "model": "Nike Men's Basketball T-Shirt",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/4ec51473-f713-4ac2-8edd-be65d8cb1d93/M+NK+TEE+LSE+SUMMIT+MURAL.png"
+  },
+  "ntee17.jpg": {
+    "model": "Nike SB Skate T-Shirt",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/53d3dac7-2c29-43f6-99c4-86bc47e3501f/U+NK+SB+TEE+LSE+CHMPG+DUNK.png"
+  },
+  "ntee18.jpg": {
+    "model": "Nike Sportswear Premium Essentials Men's Long-Sleeve T-Shirt",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/dcbdba51-b4bf-44d2-89e2-c95984c0281b/M+NSW+TEE+LSE+LS+PREM+ESS+SUST.png"
+  },
+  "ntee20.jpg": {
+    "model": "Nike Standard Issue Men's Dri-FIT Basketball T-Shirt",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/cc6f7d20-fbd9-49e1-b015-68a93f35ef8f/M+NK+DF+SI+SS+TEE.png"
+  },
+  "ntee21.jpg": {
+    "model": "Nike Sportswear T-Shirt",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/4f2674ac-7ab9-4410-919b-89aace159c46/U+NSW+TEE+LSE+SHRT+BOXY+ESSNTL.png"
+  },
+  "ntee22.jpg": {
+    "model": "Nike Sportswear Men's Vintage-Washed T-Shirt",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/3a6728e5-0e8c-4fcf-8e6e-dab3a26ab27a/M+NSW+SS+MAX+90+TEE+CWASH.png"
+  },
+  "ntee25.jpg": {
+    "model": "Nike Sportswear Men's Thermal Top",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/5785b8e1-b51c-4a80-a12e-b2dfb1afcad0/M+NK+THERMAL+WP.png"
+  },
+  "ntee26.jpg": {
+    "model": "Nike Premier Men's Dri-FIT Long-Sleeve Soccer Jersey",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/e1ef5007-6e93-4b64-a83c-1c77db6573ce/M+NK+DF+PRMR+LS+JSY.png"
+  },
+  "ntee27.jpg": {
+    "model": "Nike Club Men's Long-Sleeve Rugby Top",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/1875c53c-2f3d-4c8d-b435-2818a3920828/M+NK+CLUB+LS++RUGBY+TOP.png"
+  },
+  "ntee28.jpg": {
+    "model": "Nike SB Skate Crew",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/4062993e-5804-4012-b430-6dc672115790/U+NK+SB+BLEACHER+CREW.png"
+  },
+  "ntee29.jpg": {
+    "model": "Nike Jordan Sport Men's Dri-FIT T-Shirt",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/82a8982e-f81a-4e8a-9184-4266c648950c/M+J+DF+SPT+GFS+SS+CREW+FM.png"
+  },
+  "ntee30.jpg": {
+    "model": "Nike Jordan Men's Boxy T-Shirt",
+    "page": "https://www.nike.com/w/mens-tops-t-shirts-9om13znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d19c6e4b-ba0e-4f55-bc96-621f5193090b/M+J+SS+1991+BXY+TEE+AJ4.png"
+  },
+  "npant0.jpg": {
+    "model": "Nike Solo Fleece Men's Bungee Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/4ed33fad-63b9-4ebe-8313-7e81ed07805d/M+NK+SOLO+BB+BUNGEE+PANT.png"
+  },
+  "npant1.jpg": {
+    "model": "Nike Solo Fleece Men's Loose Cuffed Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/81a52a4d-6aeb-4d4c-80f9-95f6ac2ad06f/M+NK+SOLO+BB+CUFF+PANT+GFX.png"
+  },
+  "npant2.jpg": {
+    "model": "Nike Tech Boreas Men's Loose Therma-FIT Open-Hem Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/5a3e6d08-a7bd-461b-8b04-742e41f2a7da/M+NK+TCH+TF+BOREAS+OH+PANT.png"
+  },
+  "npant3.jpg": {
+    "model": "Nike Tech Men's Fleece Open-Hem Pants with Reflective Accents",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/1ef38057-2ea1-4b91-a068-67749b5cfe77/M+NK+TECH+FLC+OH+PANT+RFLCTV.png"
+  },
+  "npant4.jpg": {
+    "model": "Nike Tech Men's Open-Hem Fleece Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/4dc9b3b1-79bf-42e8-ae55-a39eeed8940e/M+NK+TECH+FLC+OH+PANT.png"
+  },
+  "npant5.jpg": {
+    "model": "Nike Tech Men's Loose Reflective Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/94f387ee-dd7e-443b-b5cc-fe493ce95ffa/M+NK+TCH+ALPHA+RFLC+DYE+OS+PNT.png"
+  },
+  "npant6.jpg": {
+    "model": "Nike Solo Fleece Men's Cuffed Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/7ff3dc76-962f-43fe-bf8e-1b8637f03d85/M+NK+SOLO+BB+CUFF+PANT+DSTITCH.png"
+  },
+  "npant7.jpg": {
+    "model": "Nike Air Men's Open-Hem Fleece Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/71985912-f2c1-4077-938d-455e4d81e500/M+NK+AIR+BB+OH+PANT.png"
+  },
+  "npant8.jpg": {
+    "model": "Nike Solo Swoosh Fleece Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/9e15e820-5f42-4db7-bb0e-02d1645597a5/U+NSW+NK+SS+FLC+PNT+GFX+UNV.png"
+  },
+  "npant10.jpg": {
+    "model": "Nike Tech Men's Loose Therma-FIT Shori Knit Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b7e88a8f-526b-49c2-bfbd-5515ae8fd361/M+NK+TCH+TF+SHORI+DWR+PANT.png"
+  },
+  "npant12.jpg": {
+    "model": "Nike Tech Men's Fleece Tapered Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/26977cc5-0290-4724-a55c-082a31483330/M+NK+TCH+FLC+TAPER+PANT+MM.png"
+  },
+  "npant13.jpg": {
+    "model": "Nike Club Men's Fleece Cuffed Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/bbf1abd0-cca5-4e25-98be-976feee761ca/M+NK+CLUB+BB+CUFF+PANT+AOP+CTB.png"
+  },
+  "npant14.jpg": {
+    "model": "Nike Tech Helios Men's Dri-FIT Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/4a3a6789-92c7-49aa-850b-af3abce4f14b/M+NK+DF+TECH+HELIOS+SUN+PANT.png"
+  },
+  "npant15.jpg": {
+    "model": "Nike Tech Men's Fleece Joggers",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/71f3fc2d-5a07-4c41-91d5-d10d55612cbd/M+NK+TCH+FLC+JGGR.png"
+  },
+  "npant16.jpg": {
+    "model": "Nike Tech Men's Woven Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/79fa6247-0173-48b2-be6b-454aaeaa76d8/M+NK+DF+TCH+WVN+OH+PANT.png"
+  },
+  "npant17.jpg": {
+    "model": "Nike Project F.R.O.G. Men's Fuzzy Loose Open-Hem Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/7752742d-a90c-425f-bd97-024a0cda4d4e/M+NK+PF+FUZZY+OH+PANT.png"
+  },
+  "npant18.jpg": {
+    "model": "Nike Tech Men's Color-Block Open-Hem Fleece Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/837fbe7c-333e-4f06-9b87-59a1265d7104/M+NK+TECH+FLC+PRO+CB+OH+PANT.png"
+  },
+  "npant19.jpg": {
+    "model": "Nike Club Men's Open-Hem Fleece Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/776612b7-8db3-4af2-ac84-cf3746538d3c/M+NK+CLUB+BB+OH+PANT.png"
+  },
+  "npant20.jpg": {
+    "model": "Nike Sportswear Club Men's Joggers",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/474a14c9-a5c0-4d00-902e-2be4730ff96c/M+NK+CLUB+BB+JOGGER.png"
+  },
+  "npant21.jpg": {
+    "model": "Nike Club Men's Fleece Cargo Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/15d25d12-30e6-4b53-8d3a-b28f8382498e/M+NK+CLUB+BB+CARGO+PANT.png"
+  },
+  "npant23.jpg": {
+    "model": "Nike Standard Issue Men's Brushed Open Hem Basketball Pants",
+    "page": "https://www.nike.com/w/mens-pants-tights-2kq19znik1",
+    "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d024b11d-4491-47f3-8fd1-baa770a29bd2/M+NK+TF+SI+BRSH+OPHEM+PNT+CAMO.png"
+  },
+  "ppant0.jpg": {
+    "model": "Puma A$AP ROCKY x PUMA Men's Quilted Sweatpants, Pop Red",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/636688/60/mod01/fnd/PNA/fmt/png/A$AP-ROCKY-x-PUMA-Men's-Quilted-Sweatpants"
+  },
+  "ppant1.jpg": {
+    "model": "Puma T7 Men's Track Pants, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/629588/01/mod01/fnd/PNA/fmt/png/T7-Men's-Track-Pants"
+  },
+  "ppant2.jpg": {
+    "model": "Puma x ANTISOCIALSOCIALCLUB Men's Oversized T7 Track Pants, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/639391/01/mod01/fnd/PNA/fmt/png/PUMA-x-ANTISOCIALSOCIALCLUB-Men's-Oversized-T7-Track-Pants"
+  },
+  "ppant3.jpg": {
+    "model": "Puma T7 Men's Relaxed Track Pants, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/629589/01/mod01/fnd/PNA/fmt/png/T7-Men's-Relaxed-Track-Pants"
+  },
+  "ppant4.jpg": {
+    "model": "Puma Lightspeed Men's 8\" Running Half Tight, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/528424/01/mod01/fnd/PNA/fmt/png/Lightspeed-Men's-8\"-Running-Half-Tight"
+  },
+  "ppant5.jpg": {
+    "model": "Puma x JABBAWOCKEEZ Men's Relaxed T7 Track Pants, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/639825/01/mod01/fnd/PNA/fmt/png/PUMA-x-JABBAWOCKEEZ-Men's-Relaxed-T7-Track-Pants"
+  },
+  "ppant6.jpg": {
+    "model": "Puma KING Men's Oversized Sweatpants, Kona Brown",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/637219/72/mod01/fnd/PNA/fmt/png/KING-Men's-Oversized-Sweatpants"
+  },
+  "ppant7.jpg": {
+    "model": "Puma CLRT Men's Relaxed Track Pants, Chocolate Fondue",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/637196/33/mod01/fnd/PNA/fmt/png/CLRT-Men's-Relaxed-Track-Pants"
+  },
+  "ppant8.jpg": {
+    "model": "Puma PUMATECH Men's Oversized Pants, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/636744/01/mod01/fnd/PNA/fmt/png/PUMATECH-Men's-Oversized-Pants"
+  },
+  "ppant9.jpg": {
+    "model": "Puma Cloudspun Ultra Soft Men's Training Joggers, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/527596/01/mod01/fnd/PNA/fmt/png/Cloudspun-Ultra-Soft-Men's-Training-Joggers"
+  },
+  "ppant10.jpg": {
+    "model": "Puma Portugal ftblCulture Men's Soccer Pants, PUMA Black-PUMA White",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/784824/28/mod01/fnd/PNA/fmt/png/Portugal-ftblCulture-Men's-Soccer-Pants"
+  },
+  "ppant11.jpg": {
+    "model": "Puma x STRANGER THINGS Oversized Sweatpants Men, Pale Plum",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/637843/02/mod01/fnd/PNA/fmt/png/PUMA-x-STRANGER-THINGS-Oversized-Sweatpants-Men"
+  },
+  "ppant12.jpg": {
+    "model": "Puma McLAREN MASTERCARD F1 TEAM x CULTURE KINGS Men's Track Pants, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/641570/01/mod01/fnd/PNA/fmt/png/McLAREN-MASTERCARD-F1-TEAM-x-CULTURE-KINGS-Men's-Track-Pants"
+  },
+  "ppant13.jpg": {
+    "model": "Puma Essentials Men's Relaxed Sweatpants, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/636709/01/mod01/fnd/PNA/fmt/png/PUMA-Essentials-Men's-Relaxed-Sweatpants"
+  },
+  "ppant14.jpg": {
+    "model": "Puma Portugal Men's Slim Soccer Training Pants, Ocean Tropic-Silver Mist",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/784780/15/mod01/fnd/PNA/fmt/png/Portugal-Men's-Slim-Soccer-Training-Pants"
+  },
+  "ppant15.jpg": {
+    "model": "Puma T7 Unisex Oversized Track Pants, For All Time Red",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/629594/11/mod01/fnd/PNA/fmt/png/T7-Unisex-Oversized-Track-Pants"
+  },
+  "ppant16.jpg": {
+    "model": "Puma FUTURE.PUMA.ARCHIVE Unisex Relaxed Washed Twill Track Pants, Rich Cocoa",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/638361/91/mod01/fnd/PNA/fmt/png/FUTURE.PUMA.ARCHIVE-Unisex-Relaxed-Washed-Twill-Track-Pants"
+  },
+  "ppant17.jpg": {
+    "model": "Puma T7 Men's Track Pants, For All Time Red",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/629588/11/mod01/fnd/PNA/fmt/png/T7-Men's-Track-Pants"
+  },
+  "ppant18.jpg": {
+    "model": "Puma x SAYSKY Men's 9\" Running Half Tights, Strong Gray",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/529773/99/mod01/fnd/PNA/fmt/png/PUMA-x-SAYSKY-Men's-9\"-Running-Half-Tights"
+  },
+  "ppant19.jpg": {
+    "model": "Puma individualFINAL Men's Slim Soccer Training Pants, Deep Navy-PUMA White",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/661014/10/mod01/fnd/PNA/fmt/png/individualFINAL-Men's-Slim-Soccer-Training-Pants"
+  },
+  "ppant20.jpg": {
+    "model": "Puma x STRANGER THINGS Oversized Sweatpants Men, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/637843/01/mod01/fnd/PNA/fmt/png/PUMA-x-STRANGER-THINGS-Oversized-Sweatpants-Men"
+  },
+  "ppant21.jpg": {
+    "model": "Puma HALI Ring Walk Break-Away T7 Basketball Pants Men, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/640675/01/fnd/PNA/fmt/png/HALI-Ring-Walk-Break-Away-T7-Basketball-Pants-Men"
+  },
+  "ppant22.jpg": {
+    "model": "Puma Essentials Men's Carpenter Pants, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/636712/01/mod01/fnd/PNA/fmt/png/PUMA-Essentials-Men's-Carpenter-Pants"
+  },
+  "ppant23.jpg": {
+    "model": "Puma T7 Men's Relaxed Track Pants, For All Time Red",
+    "page": "https://us.puma.com/us/en/men/clothing/pants",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/629589/11/mod01/fnd/PNA/fmt/png/T7-Men's-Relaxed-Track-Pants"
+  },
+  "ptee0.jpg": {
+    "model": "Puma Scuderia Ferrari Men's Graphic Tee, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/637004/01/mod01/fnd/PNA/fmt/png/Scuderia-Ferrari-Men's-Graphic-Tee"
+  },
+  "ptee1.jpg": {
+    "model": "Puma Cloudspun Ultra Soft Men's Training Tee, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/527593/01/mod01/fnd/PNA/fmt/png/Cloudspun-Ultra-Soft-Men's-Training-Tee"
+  },
+  "ptee2.jpg": {
+    "model": "Puma Portugal Men's Quarter-Zip Soccer Top, Ocean Tropic-Silver Mist",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/784772/15/mod01/fnd/PNA/fmt/png/Portugal-Men's-Quarter-Zip-Soccer-Top"
+  },
+  "ptee3.jpg": {
+    "model": "Puma McLAREN MASTERCARD F1 TEAM x CULTURE KINGS Lando and Oscar Men's Tee, Titan Black",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/641566/04/mod01/fnd/PNA/fmt/png/McLAREN-MASTERCARD-F1-TEAM-x-CULTURE-KINGS-Lando-and-Oscar-Men's-Tee"
+  },
+  "ptee4.jpg": {
+    "model": "Puma x JABBAWOCKEEZ Men's Graphic Tee, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/640563/01/mod01/fnd/PNA/fmt/png/PUMA-x-JABBAWOCKEEZ-Men's-Graphic-Tee"
+  },
+  "ptee5.jpg": {
+    "model": "Puma x ANTISOCIALSOCIALCLUB Men's Knit Crew Sweater, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/639389/01/mod01/fnd/PNA/fmt/png/PUMA-x-ANTISOCIALSOCIALCLUB-Men's-Knit-Crew-Sweater"
+  },
+  "ptee6.jpg": {
+    "model": "Puma x ANTISOCIALSOCIALCLUB Men's Relaxed Graphic Tee, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/639393/01/mod01/fnd/PNA/fmt/png/PUMA-x-ANTISOCIALSOCIALCLUB-Men's-Relaxed-Graphic-Tee"
+  },
+  "ptee7.jpg": {
+    "model": "Puma T7 Men's Tee, For All Time Red",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/629592/11/mod01/fnd/PNA/fmt/png/T7-Men's-Tee"
+  },
+  "ptee8.jpg": {
+    "model": "Puma Portugal 2026 Home Player Jersey Men, Club Red-Green Lagoon",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/788141/77/bv/fnd/PNA/fmt/png/Portugal-2026-Home-Player-Jersey-Men"
+  },
+  "ptee9.jpg": {
+    "model": "Puma Pumas UNAM Alternative 26/27 Estadio Jersey Men, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/714414/01/mod01/fnd/PNA/fmt/png/Pumas-UNAM-Alternative-26/27-Estadio-Jersey-Men"
+  },
+  "ptee10.jpg": {
+    "model": "Puma Portugal Away Player Men's Soccer Jersey, PUMA White-Green Lagoon",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/788146/77/mod01/fnd/PNA/fmt/png/Portugal-Away-Player-Men's-Soccer-Jersey"
+  },
+  "ptee11.jpg": {
+    "model": "Puma Manchester City Away Men's Soccer Jersey, PUMA Black-Flaxen",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/784339/03/mod01/fnd/PNA/fmt/png/Manchester-City-Away-Men's-Soccer-Jersey"
+  },
+  "ptee12.jpg": {
+    "model": "Puma Manchester City Home Men's Soccer Jersey, Team Light Blue-Icy Blue",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/784326/01/mod01/fnd/PNA/fmt/png/Manchester-City-Home-Men's-Soccer-Jersey"
+  },
+  "ptee13.jpg": {
+    "model": "Puma Portugal Home Men's Soccer Jersey, Club Red-Green Lagoon",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/783278/01/mod01/fnd/PNA/fmt/png/Portugal-Home-Men's-Soccer-Jersey"
+  },
+  "ptee14.jpg": {
+    "model": "Puma Pumas UNAM Away 26/27 Estadio Men's Soccer Jersey, PUMA White",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/714091/01/fnd/PNA/fmt/png/Pumas-UNAM-Away-26/27-Estadio-Men's-Soccer-Jersey"
+  },
+  "ptee15.jpg": {
+    "model": "Puma Manchester City Away Men's Long Sleeve Soccer Jersey, PUMA Black-Flaxen",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/784340/03/mod01/fnd/PNA/fmt/png/Manchester-City-Away-Men's-Long-Sleeve-Soccer-Jersey"
+  },
+  "ptee16.jpg": {
+    "model": "Puma Palmeiras Torcedor 2026 Home Men's Soccer Jersey, Power Green",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/787218/01/fnd/PNA/fmt/png/Palmeiras-Torcedor-2026-Home-Men's-Soccer-Jersey"
+  },
+  "ptee17.jpg": {
+    "model": "Puma Manchester City x C.P. Company Men's Authentic Soccer Jersey, Maple Syrup-PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/787676/08/mod01/fnd/PNA/fmt/png/Manchester-City-x-C.P.-Company-Men's-Authentic-Soccer-Jersey"
+  },
+  "ptee18.jpg": {
+    "model": "Puma AC Milan Home Men's Soccer Jersey, PUMA Black-For All Time Red",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/784121/01/mod01/fnd/PNA/fmt/png/AC-Milan-Home-Men's-Soccer-Jersey"
+  },
+  "ptee19.jpg": {
+    "model": "Puma Manchester City x C.P. Company Men's Soccer Jersey, Maple Syrup-PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/787672/08/mod01/fnd/PNA/fmt/png/Manchester-City-x-C.P.-Company-Men's-Soccer-Jersey"
+  },
+  "ptee20.jpg": {
+    "model": "Puma Manchester City Third Men's Long Sleeve Soccer Jersey, PUMA White-Blazing Blue",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/784353/06/mod01/fnd/PNA/fmt/png/Manchester-City-Third-Men's-Long-Sleeve-Soccer-Jersey"
+  },
+  "ptee21.jpg": {
+    "model": "Puma Borussia Dortmund Home Men's Soccer Jersey, Faster Yellow-PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/784088/01/mod01/fnd/PNA/fmt/png/Borussia-Dortmund-Home-Men's-Soccer-Jersey"
+  },
+  "ptee22.jpg": {
+    "model": "Puma Pumas UNAM Home 26/27 Estadio Men's Soccer Jersey, New Navy",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/714089/01/fnd/PNA/fmt/png/Pumas-UNAM-Home-26/27-Estadio-Men's-Soccer-Jersey"
+  },
+  "ptee23.jpg": {
+    "model": "Puma Manchester City x C.P. Company Men's Authentic Goalkeeper Soccer Jersey, PUMA Olive-PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing/t-shirts",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/787683/10/mod01/fnd/PNA/fmt/png/Manchester-City-x-C.P.-Company-Men's-Authentic-Goalkeeper-Soccer-Jersey"
+  },
+  "pcloth0.jpg": {
+    "model": "Puma A$AP ROCKY x PUMA Quilted Oversized Hoodie, Pop Red",
+    "page": "https://us.puma.com/us/en/men/clothing",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/629520/60/mod01/fnd/PNA/fmt/png/A$AP-ROCKY-x-PUMA-Quilted-Oversized-Hoodie"
+  },
+  "pcloth2.jpg": {
+    "model": "Puma A$AP ROCKY x PUMA Quilted Oversized Hoodie, PUMA Black",
+    "page": "https://us.puma.com/us/en/men/clothing",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/629520/01/mod01/fnd/PNA/fmt/png/A$AP-ROCKY-x-PUMA-Quilted-Oversized-Hoodie"
+  },
+  "pcloth3.jpg": {
+    "model": "Puma HALI Grind-It-Out Basketball Hoodie Men, Medium Gray Heather",
+    "page": "https://us.puma.com/us/en/men/clothing",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/640676/01/mod01/fnd/PNA/fmt/png/HALI-Grind-It-Out-Basketball-Hoodie-Men"
+  },
+  "pcloth4.jpg": {
+    "model": "Puma x ZETA PHI BETA SORORITY, INC. Unisex Relaxed Hoodie, Festive Blue",
+    "page": "https://us.puma.com/us/en/men/clothing",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/640584/58/fnd/PNA/fmt/png/PUMA-x-ZETA-PHI-BETA-SORORITY,-INC.-Unisex-Relaxed-Hoodie"
+  },
+  "pcloth5.jpg": {
+    "model": "Puma x KAPPA ALPHA PSI FRATERNITY, INC. Unisex Relaxed Hoodie, Racing Red",
+    "page": "https://us.puma.com/us/en/men/clothing",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/640582/21/fnd/PNA/fmt/png/PUMA-x-KAPPA-ALPHA-PSI-FRATERNITY,-INC.-Unisex-Relaxed-Hoodie"
+  },
+  "pcloth6.jpg": {
+    "model": "Puma x OMEGA PSI PHI FRATERNITY, INC. Unisex Relaxed Hoodie, Dark Purple",
+    "page": "https://us.puma.com/us/en/men/clothing",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/640578/45/fnd/PNA/fmt/png/PUMA-x-OMEGA-PSI-PHI-FRATERNITY,-INC.-Unisex-Relaxed-Hoodie"
+  },
+  "pcloth19.jpg": {
+    "model": "Puma x PHI BETA SIGMA FRATERNITY, INC. Unisex Relaxed Hoodie, Festive Blue",
+    "page": "https://us.puma.com/us/en/men/clothing",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/640579/58/fnd/PNA/fmt/png/PUMA-x-PHI-BETA-SIGMA-FRATERNITY,-INC.-Unisex-Relaxed-Hoodie"
+  },
+  "pcloth20.jpg": {
+    "model": "Puma x IOTA PHI THETA FRATERNITY, INC. Unisex Relaxed Hoodie, Chocotart",
+    "page": "https://us.puma.com/us/en/men/clothing",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/640576/33/fnd/PNA/fmt/png/PUMA-x-IOTA-PHI-THETA-FRATERNITY,-INC.-Unisex-Relaxed-Hoodie"
+  }
+}

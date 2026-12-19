@@ -1,0 +1,1348 @@
+openapi: 3.0.3
+info:
+  title: PizzaPitch
+  version: 1.0.0
+servers:
+- url: http://localhost:18089
+paths:
+  /api/v1/brands:
+    get:
+      summary: Count available products per brand across matching offers
+      parameters:
+        - {in: query, name: category, schema: {type: string}}
+        - {in: query, name: location, schema: {type: string}}
+        - {in: query, name: source, schema: {type: string}}
+        - {in: query, name: photos, schema: {type: boolean, default: false}}
+      responses:
+        '200':
+          description: Brands ordered by product count
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  required: [name, total]
+                  properties:
+                    name: {type: string}
+                    total: {type: integer}
+        '400':
+          description: Invalid photos flag
+  /health:
+    get:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ok'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /api/v1/auth/register:
+    post:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Session'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Credentials'
+  /api/v1/auth/login:
+    post:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Session'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Credentials'
+  /api/v1/auth/logout:
+    post:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ok'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security:
+      - jwt: []
+  /api/v1/me:
+    get:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/User'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security:
+      - jwt: []
+  /api/v1/sellers:
+    post:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Seller'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security:
+      - jwt: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SellerInput'
+  /api/v1/sellers/me:
+    get:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Seller'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security:
+      - jwt: []
+  /api/v1/categories:
+    get:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Category'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /api/v1/products:
+    get:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Hit'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      parameters:
+      - name: q
+        in: query
+        schema:
+          type: string
+      - name: brand
+        in: query
+        schema:
+          type: string
+      - name: category
+        in: query
+        schema:
+          type: string
+      - name: location
+        in: query
+        schema:
+          type: string
+      - name: seller_type
+        in: query
+        schema:
+          type: string
+      - name: min_price
+        in: query
+        schema:
+          type: integer
+      - name: max_price
+        in: query
+        schema:
+          type: integer
+      - name: sort
+        in: query
+        schema:
+          type: string
+      - name: source
+        in: query
+        schema:
+          type: string
+      - name: color
+        in: query
+        schema:
+          type: string
+      - name: size
+        in: query
+        schema:
+          type: string
+    post:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Product'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security:
+      - jwt: []
+      description: Seller or admin. Publishing requires a seller profile.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ProductInput'
+  /api/v1/products/{id}:
+    get:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Product'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+  /api/v1/products/{id}/offers:
+    get:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Offer'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+  /api/v1/products/{id}/history:
+    get:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Price'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+  /api/v1/listings:
+    get:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Listing'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security:
+      - jwt: []
+      description: Seller or admin. Publishing requires a seller profile.
+    post:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Listing'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security:
+      - jwt: []
+      description: Seller or admin. Publishing requires a seller profile.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ListingInput'
+  /api/v1/listings/{id}:
+    patch:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ok'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security:
+      - jwt: []
+      description: Seller or admin. Publishing requires a seller profile.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Changes'
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+  /api/v1/favorites:
+    get:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Product'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security:
+      - jwt: []
+  /api/v1/favorites/{id}:
+    put:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ok'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security:
+      - jwt: []
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+    delete:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ok'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security:
+      - jwt: []
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+  /api/v1/orders:
+    get:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/OrderDetail'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security:
+      - jwt: []
+    post:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Order'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security:
+      - jwt: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Buy'
+  /api/v1/orders/{id}:
+    patch:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ok'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security:
+      - jwt: []
+      description: Seller or admin. Publishing requires a seller profile.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Status'
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+  /api/v1/search:
+    post:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Hit'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Query'
+      parameters:
+      - name: brand
+        in: query
+        schema:
+          type: string
+      - name: category
+        in: query
+        schema:
+          type: string
+      - name: location
+        in: query
+        schema:
+          type: string
+      - name: seller_type
+        in: query
+        schema:
+          type: string
+      - name: min_price
+        in: query
+        schema:
+          type: integer
+      - name: max_price
+        in: query
+        schema:
+          type: integer
+      - name: sort
+        in: query
+        schema:
+          type: string
+      - name: source
+        in: query
+        schema:
+          type: string
+      - name: color
+        in: query
+        schema:
+          type: string
+      - name: size
+        in: query
+        schema:
+          type: string
+  /api/v1/search/understand:
+    post:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Filters'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Query'
+  /api/v1/products/match:
+    post:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Matches'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Match'
+  /api/v1/assistant/chat:
+    post:
+      parameters:
+        - in: header
+          name: Accept-Language
+          schema: {type: string, enum: [kk, ru, en]}
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Answer'
+        default:
+          description: API error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ChatQuery'
+  /api/v1/stores:
+    get:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Shop'
+  /api/v1/profile:
+    put:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ok'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Profile'
+      security:
+      - jwt: []
+  /api/v1/products/{id}/reviews:
+    get:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Review'
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+    put:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ok'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ReviewInput'
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      security:
+      - jwt: []
+  /api/v1/checkout:
+    post:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Receipt'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Checkout'
+      security:
+      - jwt: []
+  /api/v1/payments:
+    get:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Receipt'
+      security:
+      - jwt: []
+components:
+  securitySchemes:
+    jwt:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  schemas:
+    Ok:
+      type: object
+      properties:
+        ok:
+          type: boolean
+      required:
+      - ok
+    Error:
+      type: object
+      properties:
+        error:
+          type: string
+      required:
+      - error
+    Credentials:
+      type: object
+      properties:
+        email:
+          type: string
+        password:
+          type: string
+          minLength: 8
+          maxLength: 72
+      required:
+      - email
+      - password
+    Session:
+      type: object
+      properties:
+        token:
+          type: string
+        id:
+          type: integer
+      required:
+      - token
+      - id
+    User:
+      type: object
+      properties:
+        id:
+          type: integer
+        email:
+          type: string
+        role:
+          type: string
+        display_name: &id001
+          type: string
+        city: &id002
+          type: string
+        alerts: &id003
+          type: boolean
+        local_first: &id004
+          type: boolean
+      required:
+      - id
+      - email
+      - role
+    SellerInput:
+      type: object
+      properties:
+        name:
+          type: string
+        kind:
+          type: string
+          enum:
+          - business
+          - private
+      required:
+      - name
+      - kind
+    Seller:
+      type: object
+      properties:
+        id:
+          type: integer
+        user_id:
+          type: integer
+        name:
+          type: string
+        kind:
+          type: string
+      required:
+      - id
+      - user_id
+      - name
+      - kind
+    Category:
+      type: object
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+      required:
+      - id
+      - name
+    ProductInput:
+      type: object
+      properties:
+        category_id:
+          type: integer
+        name:
+          type: string
+        brand:
+          type: string
+        description:
+          type: string
+        specs:
+          type: object
+      required:
+      - category_id
+      - name
+      - brand
+    Product:
+      type: object
+      properties:
+        id:
+          type: integer
+        category_id:
+          type: integer
+        name:
+          type: string
+        brand:
+          type: string
+        description:
+          type: string
+        specs:
+          type: object
+        sample:
+          type: boolean
+      required:
+      - id
+      - category_id
+      - name
+      - brand
+      - description
+    Hit:
+      type: object
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        brand:
+          type: string
+        category:
+          type: string
+        price:
+          type: integer
+        offer_count:
+          type: integer
+        cities:
+          type: array
+          items:
+            type: string
+        source_id:
+          type: integer
+          nullable: true
+        seller:
+          type: string
+        local_offer:
+          type: boolean
+        color:
+          type: string
+          nullable: true
+        sizes:
+          type: string
+          nullable: true
+        shape:
+          type: string
+          nullable: true
+      required:
+      - id
+      - name
+      - brand
+      - category
+      - price
+      - offer_count
+    Offer:
+      type: object
+      properties:
+        product_id:
+          type: integer
+        listing_id:
+          type: integer
+          nullable: true
+        seller:
+          type: string
+        seller_type:
+          type: string
+        price:
+          type: integer
+        location:
+          type: string
+        url:
+          type: string
+          nullable: true
+        sample:
+          type: boolean
+        seller_id:
+          type: integer
+          nullable: true
+        external_id:
+          type: integer
+          nullable: true
+        source_id:
+          type: integer
+          nullable: true
+        stock:
+          type: integer
+          nullable: true
+      required:
+      - product_id
+      - listing_id
+      - seller
+      - seller_type
+      - price
+      - location
+      - url
+    Price:
+      type: object
+      properties:
+        id:
+          type: integer
+        listing_id:
+          type: integer
+          nullable: true
+        external_product_id:
+          type: integer
+          nullable: true
+        price:
+          type: integer
+        seller:
+          type: string
+        location:
+          type: string
+        sample:
+          type: boolean
+        recorded_at:
+          type: string
+      required:
+      - id
+      - listing_id
+      - external_product_id
+      - price
+      - recorded_at
+    ListingInput:
+      type: object
+      properties:
+        product_id:
+          type: integer
+        price:
+          type: integer
+        location:
+          type: string
+        stock:
+          type: integer
+      required:
+      - product_id
+      - price
+      - location
+      - stock
+    Listing:
+      type: object
+      properties:
+        id:
+          type: integer
+        seller_id:
+          type: integer
+        product_id:
+          type: integer
+        price:
+          type: integer
+        location:
+          type: string
+        stock:
+          type: integer
+      required:
+      - id
+      - seller_id
+      - product_id
+      - price
+      - location
+      - stock
+    Changes:
+      type: object
+      properties:
+        price:
+          type: integer
+        stock:
+          type: integer
+      minProperties: 1
+    Buy:
+      type: object
+      properties:
+        listing_id:
+          type: integer
+        quantity:
+          type: integer
+      required:
+      - listing_id
+      - quantity
+    Status:
+      type: object
+      properties:
+        status:
+          type: string
+          enum:
+          - cancelled
+          - shipped
+          - delivered
+      required:
+      - status
+    Order:
+      type: object
+      properties:
+        id:
+          type: integer
+        user_id:
+          type: integer
+        status:
+          type: string
+        created_at:
+          type: string
+      required:
+      - id
+      - user_id
+      - status
+      - created_at
+    OrderDetail:
+      type: object
+      properties:
+        id:
+          type: integer
+        user_id:
+          type: integer
+        status:
+          type: string
+        created_at:
+          type: string
+        listing_id:
+          type: integer
+        quantity:
+          type: integer
+        unit_price:
+          type: integer
+      required:
+      - id
+      - user_id
+      - status
+      - created_at
+      - listing_id
+      - quantity
+      - unit_price
+    ChatQuery:
+      type: object
+      additionalProperties: false
+      required: [query]
+      properties:
+        query: {type: string, minLength: 1, maxLength: 500}
+        history:
+          type: array
+          description: Earlier user questions, oldest first
+          maxItems: 4
+          items: {type: string, minLength: 1, maxLength: 500}
+        location: {type: string, nullable: true, maxLength: 50}
+    Query:
+      type: object
+      properties:
+        query:
+          type: string
+      required:
+      - query
+    Filters:
+      type: object
+      properties:
+        category:
+          type: string
+          nullable: true
+        model:
+          type: string
+          nullable: true
+        brand:
+          type: string
+          nullable: true
+        currency:
+          type: string
+        location:
+          type: string
+          nullable: true
+        seller_type:
+          type: string
+          nullable: true
+        min_price:
+          type: integer
+          nullable: true
+        max_price:
+          type: integer
+          nullable: true
+        size:
+          type: string
+          nullable: true
+        color:
+          type: string
+          nullable: true
+      required:
+      - category
+      - model
+      - brand
+      - currency
+      - location
+      - seller_type
+      - min_price
+      - max_price
+    Candidate:
+      type: object
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        brand:
+          type: string
+      required:
+      - id
+      - name
+    Match:
+      type: object
+      properties:
+        product:
+          $ref: '#/components/schemas/Candidate'
+        candidates:
+          type: array
+          items:
+            $ref: '#/components/schemas/Candidate'
+      required:
+      - product
+      - candidates
+    Score:
+      type: object
+      properties:
+        id:
+          type: integer
+        score:
+          type: number
+      required:
+      - id
+      - score
+    Matches:
+      type: object
+      properties:
+        matches:
+          type: array
+          items:
+            $ref: '#/components/schemas/Score'
+      required:
+      - matches
+    Answer:
+      type: object
+      properties:
+        answer:
+          type: string
+        product_ids:
+          type: array
+          items:
+            type: integer
+      required:
+      - answer
+      - product_ids
+    Profile:
+      type: object
+      properties:
+        display_name: *id001
+        city: *id002
+        alerts: *id003
+        local_first: *id004
+    Shop:
+      type: object
+      properties:
+        code:
+          type: string
+        name:
+          type: string
+        kind:
+          type: string
+        logo:
+          type: string
+        total:
+          type: integer
+        cities:
+          type: array
+          items:
+            type: string
+    ReviewInput:
+      type: object
+      properties:
+        rating:
+          type: integer
+        body:
+          type: string
+    Review:
+      type: object
+      properties:
+        author:
+          type: string
+        body:
+          type: string
+        rating:
+          type: integer
+        updated_at:
+          type: string
+    Checkout:
+      type: object
+      properties:
+        request_id:
+          type: string
+        listing_id:
+          type: integer
+        external_id:
+          type: integer
+        quantity:
+          type: integer
+        method:
+          type: string
+          enum:
+          - card
+          - qr
+        delivery:
+          type: string
+          enum:
+          - pickup
+          - courier
+        price:
+          type: integer
+        size:
+          type: string
+      required:
+      - request_id
+      - quantity
+      - method
+      - delivery
+      - price
+    Receipt:
+      type: object
+      properties:
+        id:
+          type: integer
+        user_id:
+          type: integer
+        seller:
+          type: string
+        city:
+          type: string
+        amount:
+          type: integer
+        quantity:
+          type: integer
+        product_id:
+          type: integer
+        method:
+          type: string
+        delivery:
+          type: string
+        created_at:
+          type: string
+        order_id:
+          type: integer
+          nullable: true
+        external_id:
+          type: integer
+          nullable: true
+        size:
+          type: string
