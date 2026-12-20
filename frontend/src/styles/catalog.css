@@ -1,0 +1,174 @@
+.catalogBlock {
+  margin: 0 0 24px;
+}
+.catalogTitle,
+.catalogTitle button,
+.categoryBrands {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.catalogTitle {
+  margin-bottom: 12px;
+}
+.catalogTitle h2 {
+  font-size: 21px;
+  letter-spacing: -0.6px;
+}
+.catalogTitle button {
+  color: var(--purple);
+  font-size: 14px;
+}
+.catalogTitle .expandCats {
+  display: none;
+  margin-left: auto;
+}
+.catalogGrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 9px;
+}
+.catalogGrid button {
+  display: block;
+  position: relative;
+  background: #f4f4f7;
+  border-radius: 16px;
+  text-align: left;
+  overflow: hidden;
+  height: 101px;
+}
+.catalogGrid button span {
+  position: absolute;
+  top: 12px;
+  left: 13px;
+  font-size: 14px;
+  letter-spacing: -0.3px;
+  font-weight: 650;
+  z-index: 1;
+}
+.categoryBrands {
+  flex-wrap: wrap;
+  max-height: 210px;
+  overflow: auto;
+  padding: 3px;
+}
+.categoryBrands button {
+  border-radius: 13px;
+  border: 1px solid var(--border);
+  padding: 8px 12px;
+  font-size: 14px;
+  min-height: 50px;
+}
+.categoryBrands button img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+.categoryBrands .selected,
+.categoryBrands button:hover {
+  color: var(--purple);
+  border-color: var(--purple);
+  background: #f6f3ff;
+}
+.platformScope {
+  margin: 18px 0;
+}
+.platformScope button {
+  flex-grow: 0;
+}
+.platformTable table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+}
+.platformTable caption {
+  text-align: left;
+  font-weight: 650;
+  padding: 12px 0;
+}
+.platformTable td,
+.platformTable th {
+  text-align: left;
+  padding: 12px 6px;
+  border-bottom: 1px solid var(--border);
+}
+.platformTable th {
+  font-weight: 550;
+  color: #656177;
+}
+.platformTable .shopLogo {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+.platformTable small {
+  display: block;
+  color: var(--purple);
+  margin-top: 3px;
+}
+.platformTable .primary {
+  font-size: 13px;
+  padding: 9px;
+}
+.panel .offer p {
+  white-space: pre-line;
+}
+@media (max-width: 1060px) {
+  .catalogGrid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .catalogGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .catalogTitle .expandCats {
+    display: flex;
+  }
+  .catalogGrid:not(.expanded) button:nth-child(n + 7) {
+    display: none;
+  }
+  .catalogGrid button {
+    height: 84px;
+    border-radius: 13px;
+  }
+  .catalogGrid button span {
+    font-size: 13px;
+    top: 9px;
+    left: 9px;
+  }
+  .catalogBlock {
+    margin-bottom: 16px;
+  }
+  .platformScope button {
+    flex: 1 1 120px;
+    align-self: stretch;
+  }
+  .platformTable thead {
+    display: none;
+  }
+  .platformTable tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    border-top: 1px solid var(--border);
+    align-items: center;
+    padding: 8px 0;
+  }
+  .platformTable td {
+    border: none;
+    padding: 4px 0;
+    overflow-wrap: anywhere;
+  }
+  .platformTable td:nth-child(even) {
+    text-align: right;
+  }
+  .platformTable td:nth-child(2) {
+    font-size: 12px;
+  }
+}
+@media (max-width: 440px) {
+  .catalogGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

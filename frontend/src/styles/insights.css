@@ -1,0 +1,580 @@
+/* Category art uses one continuous surface. */
+.catalogGrid button {
+  background: #f1f4f8;
+  isolation: isolate;
+  color: var(--ink);
+}
+.catalogGrid button .cover {
+  right: 2%;
+  bottom: -4%;
+  width: 68%;
+  height: 74%;
+  object-fit: contain;
+  transform: none;
+  mix-blend-mode: multiply;
+  filter: contrast(1.12);
+  mask-image: none;
+}
+.catalogGrid button:hover .cover {
+  transform: translateY(-3px);
+}
+.catalogGrid button .cover:is(.clothing, .outerwear, .sport) {
+  bottom: -11%;
+  height: 87%;
+  width: 65%;
+  right: 0;
+  object-fit: cover;
+  object-position: center 16%;
+  filter: brightness(1.08);
+  mask-image:
+    linear-gradient(to bottom, transparent, #000 11%),
+    linear-gradient(90deg, transparent, #000 20%);
+  mask-composite: intersect;
+}
+.catalogGrid button .cover.shoes {
+  width: 88%;
+  height: 112%;
+  bottom: -21%;
+  transform: rotate(-13deg);
+  filter: brightness(1.05);
+}
+.catalogGrid button .cover.bags {
+  bottom: -11%;
+  height: 89%;
+  filter: brightness(1.13);
+  mask-image: radial-gradient(ellipse, black 56%, transparent 75%);
+}
+.catalogGrid button .cover.tv {
+  width: 85%;
+  height: 91%;
+  bottom: -13%;
+  right: -5%;
+}
+.catalogGrid button .cover.speaker {
+  inset: 35% -10% auto auto;
+  translate: 0 -48%;
+  width: min(100%, 187px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  clip-path: polygon(
+    19% 57%,
+    19.5% 55%,
+    21.5% 53.6%,
+    68% 49.6%,
+    71% 49.6%,
+    79% 54%,
+    80.8% 56%,
+    80.8% 74%,
+    80% 76%,
+    78% 77%,
+    30% 82.2%,
+    27% 82%,
+    19.4% 75%
+  );
+}
+.catalogGrid button.brandShortcut {
+  color: var(--purple);
+  background: var(--tint);
+}
+.shopLogo.shopName {
+  display: grid;
+  place-items: center;
+  container-type: inline-size;
+  background: none;
+}
+.shopName b {
+  font:
+    800 18cqw/1 Arial,
+    sans-serif;
+  letter-spacing: -0.06em;
+}
+.shopName[data-logo="LC Waikiki"] b {
+  color: #1554a0;
+  font-size: 43cqw;
+  font-weight: 900;
+}
+.shopName[data-logo="H&M"] b {
+  color: #d31426;
+  font-size: 42cqw;
+  font-style: italic;
+  letter-spacing: -0.1em;
+}
+.shopName[data-logo="Koton"] b {
+  font-size: 29cqw;
+}
+.shopName[data-logo="Columbia"] b {
+  font:
+    700 22cqw/1 Georgia,
+    serif;
+}
+.shopName[data-logo="Reserved"] b {
+  font-size: 16cqw;
+  letter-spacing: 0.04em;
+}
+.byShop .shopName {
+  width: 33px;
+}
+.panel .profileHero,
+.profileHero small,
+.profileLinks button,
+.settingsNote,
+.compareHead,
+.trendHead,
+.trendInfo,
+.priceRow,
+.localHint {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.panel .profileHero {
+  padding: 24px;
+  gap: 18px;
+  background: linear-gradient(116deg, #e9f2ff, #f6f9ff);
+  border-radius: 20px;
+}
+.profileHero > span {
+  display: grid;
+  place-items: center;
+  width: 65px;
+  aspect-ratio: 1;
+  flex: none;
+  background: #1463ec;
+  color: white;
+  font-size: 26px;
+  font-weight: 750;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #fff;
+}
+.profileHero > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.profileHero h3 {
+  font-size: 22px;
+}
+.profileHero p,
+.profileHero small {
+  font-size: 14px;
+}
+.profileHero small {
+  margin-top: 6px;
+  gap: 4px;
+  color: #475b76;
+}
+.profileHero small svg,
+.localHint svg {
+  width: 15px;
+  height: 15px;
+}
+.profileHero button {
+  background: white;
+  border: 1px solid #d8e5fc;
+  border-radius: 12px;
+  padding: 10px 16px;
+  color: var(--purple);
+  margin-left: auto;
+}
+.profileTiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.profileTiles button {
+  flex-direction: column;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 18px 6px;
+  gap: 11px;
+}
+.profileTiles svg,
+.profileLinks button > svg:first-child {
+  width: 40px;
+  height: 40px;
+  background: #e9f2ff;
+  color: var(--purple);
+  padding: 10px;
+  border-radius: 13px;
+}
+.profileTiles button:nth-child(2) svg {
+  background: #ffeff3;
+  color: #da3e66;
+}
+.profileTiles button:last-child svg {
+  background: #e4f7f0;
+  color: #007b59;
+}
+.profileLinks {
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+.profileLinks button {
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 14px;
+  padding: 13px 17px;
+}
+.profileLinks button + button {
+  border-top: 1px solid var(--border);
+}
+.profileLinks small {
+  display: block;
+  color: #62738a;
+  font-weight: 400;
+  margin-top: 3px;
+}
+.profileLinks button > svg:last-child {
+  margin-left: auto;
+  color: #788497;
+}
+.profileTiles button:hover,
+.profileLinks button:hover,
+.settingsNote {
+  background: #f5f8fc;
+}
+.settingsNote {
+  padding: 12px;
+  border-radius: 10px;
+  color: #415475;
+  overflow-wrap: anywhere;
+}
+.exitProfile {
+  color: #b92c41;
+  align-self: center;
+  padding: 6px;
+}
+.accountBack {
+  padding: 7px;
+  border-radius: 50%;
+  background: #f4f6fc;
+}
+.accountBack + h2 {
+  margin-right: auto;
+}
+.localHint,
+.compareHead button {
+  color: var(--purple);
+}
+
+.compareHead,
+.trendHead,
+.trendInfo,
+.priceRow {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.offerLine strong small {
+  margin-top: 4px;
+  font-weight: 500;
+  justify-content: flex-end;
+}
+.extraCost,
+.trends > small {
+  color: #657085;
+}
+.trends {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.trends p,
+.trends small,
+.trendInfo {
+  font-size: 14px;
+}
+.trendHead > div {
+  padding: 3px;
+  background: #f0f4fa;
+  border-radius: 12px;
+}
+.trendHead button {
+  padding: 7px 14px;
+  font-size: 14px;
+  border-radius: 9px;
+}
+.trendHead button[aria-pressed="true"] {
+  background: white;
+  box-shadow: 0 1px 5px #18244819;
+  color: var(--purple);
+}
+.trendInfo {
+  padding: 11px 15px;
+  background: #f5f8fc;
+  border-radius: 12px;
+}
+.panel .trendInfo label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.panel .trends select {
+  padding: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.seriesCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+  gap: 14px;
+}
+.seriesCards > div {
+  display: grid;
+  gap: 7px;
+  border: 1px solid var(--border);
+  border-top: 3px solid;
+  border-radius: 14px;
+  padding: 12px;
+  min-width: 0;
+}
+.seriesCards strong {
+  font-size: 23px;
+}
+.drop {
+  color: #007650;
+}
+.rise {
+  color: #b64022;
+}
+.trendGraph {
+  width: 100%;
+  height: auto;
+  cursor: crosshair;
+  overflow: visible;
+}
+.trendGraph text {
+  font-size: 15px;
+  fill: #516279;
+}
+.trends details {
+  font-size: 14px;
+}
+.trends details > div {
+  padding: 14px;
+  background: #f7f9fc;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+.priceRow {
+  padding: 6px 0;
+  border-bottom: 1px solid #e6ebf2;
+}
+.gapNote {
+  background: #e7f7f1;
+  color: #06654b;
+  padding: 13px 15px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+}
+@media (max-width: 640px) {
+  .panel:has(.profileHero),
+  .panel:has(.trends) {
+    padding: 16px;
+  }
+  .panel .profileHero {
+    padding: 16px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .profileHero > span {
+    width: 47px;
+    font-size: 20px;
+  }
+  .profileHero > div {
+    flex: 1;
+  }
+  .profileHero h3 {
+    font-size: 18px;
+  }
+  .profileHero p,
+  .profileHero small {
+    font-size: 12px;
+  }
+  .profileHero button {
+    width: 100%;
+    font-size: 14px;
+    padding: 8px;
+  }
+  .profileTiles {
+    gap: 5px;
+  }
+  .profileTiles button {
+    font-size: 12px;
+    letter-spacing: -0.3px;
+    padding: 13px 3px;
+  }
+  .profileLinks button {
+    padding: 10px;
+    gap: 9px;
+    font-size: 14px;
+  }
+
+  .trendGraph text {
+    font-size: 19px;
+  }
+  .trends .trendHead h3 {
+    font-size: 16px;
+  }
+  .trends .trendHead button {
+    font-size: 13px;
+    padding: 7px 9px;
+  }
+  .seriesCards {
+    gap: 8px;
+  }
+  .seriesCards > div {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+  .seriesCards select {
+    grid-column: 1/-1;
+  }
+  .seriesCards strong {
+    font-size: 18px;
+  }
+  .seriesCards small {
+    font-size: 12px;
+  }
+}
+
+.languageSwitch {
+  display: flex;
+  align-items: center;
+  background: #e8edf5;
+  padding: 3px;
+  border-radius: 10px;
+}
+.utility .cityRow .languageSwitch button {
+  display: flex;
+  padding: 3px 8px;
+  color: #536277;
+  font-size: 12px;
+  border-radius: 7px;
+}
+.utility .cityRow .languageSwitch button[aria-pressed="true"] {
+  color: var(--purple);
+  background: white;
+  box-shadow: 0 1px 3px #13264e1c;
+}
+.marketBar.compactRail {
+  display: grid;
+  grid-template-columns: 165px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 12px;
+}
+.compactRail + .compactRail {
+  margin-bottom: 24px;
+}
+.compactRail .browseTools {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+}
+.compactRail .allShops {
+  font-size: 16px;
+  gap: 5px;
+  justify-content: start;
+  letter-spacing: -0.3px;
+  padding: 0;
+}
+.compactRail .allShops svg {
+  width: 16px;
+  height: 16px;
+  color: var(--purple);
+}
+.compactRail .allShops small {
+  font-size: 12px;
+  color: #64748b;
+}
+.compactRail .railButtons {
+  margin: 0;
+  gap: 6px;
+}
+.compactRail .railButtons button {
+  width: 23px;
+  height: 23px;
+  padding: 0;
+}
+.compactRail .railButtons svg {
+  width: 14px;
+  height: 14px;
+}
+.compactRail .shopTrack {
+  gap: 8px;
+  padding-right: 8px;
+}
+.compactRail .shopTrack button {
+  height: 52px;
+  min-width: 118px;
+  padding: 6px 14px;
+  gap: 9px;
+  border-radius: 13px;
+  font-size: 13px;
+}
+.compactRail .shopTrack .shopLogo {
+  height: 30px;
+  width: 32px;
+  object-fit: contain;
+}
+.compactRail .shopLogo:is(.wideLogo, .shopName) {
+  width: 57px;
+}
+.compactRail .shopLogo.wideLogo {
+  object-fit: cover;
+}
+.compactRail .shopLogo.mechtaLogo {
+  width: 30px !important;
+}
+.compactRail:has([data-static="true"]) .railButtons {
+  display: none;
+}
+@media (max-width: 760px) {
+  .utility .cityRow > button:not(:last-child) {
+    display: none;
+  }
+  .utility .cityRow {
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .utility .cityRow .languageSwitch button {
+    font-size: 11px;
+    padding: 3px 5px;
+  }
+  .utility .cityRow label {
+    min-width: 0;
+  }
+  .utility .cityRow label select {
+    max-width: 28vw;
+  }
+  .marketBar.compactRail {
+    display: block;
+    margin-bottom: 14px;
+  }
+  .compactRail .browseTools {
+    display: flex;
+    margin-bottom: 6px;
+    justify-content: space-between;
+  }
+  .compactRail .shopTrack button {
+    height: 45px;
+    font-size: 12px;
+    min-width: 102px;
+    padding: 5px 11px;
+  }
+  .compactRail .shopTrack .shopLogo {
+    height: 26px;
+  }
+  .compactRail .railButtons button {
+    width: 28px;
+    height: 28px;
+  }
+}
