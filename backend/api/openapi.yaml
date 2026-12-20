@@ -641,7 +641,6 @@ paths:
         content:
           application/json:
             schema:
-              $ref: '#/components/schemas/Query'
   /api/v1/stores:
     get:
       responses:

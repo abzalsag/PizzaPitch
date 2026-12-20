@@ -1,5 +1,3 @@
-from fastapi import APIRouter
-from app.schemas import Answer, Filters, Query, Matches, MatchRequest
 from app.services.matching import match
 from llm.agents.shop import chat
 from llm.chains.search import understand
@@ -18,5 +16,3 @@ def rank(body: MatchRequest) -> Matches:
 
 
 @router.post("/assistant/chat")
-def assistant(body: Query) -> Answer:
-    return chat(body.query)

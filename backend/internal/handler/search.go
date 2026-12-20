@@ -14,7 +14,6 @@ import (
 	"time"
 )
 
-func (a *API) ai(ctx context.Context, path string, body io.Reader) (json.RawMessage, error) {
 	bad := problem{502, "AI service unavailable"}
 	req, e := http.NewRequestWithContext(ctx, "POST", a.AI+path, body)
 	if e != nil {

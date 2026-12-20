@@ -65,7 +65,6 @@ func New(c config.Config, s *repository.Store) http.Handler {
 	}))
 	for _, pattern := range []string{
 		"GET /health",
-		"GET /stores", "GET /products/{id}/reviews", "PUT /products/{id}/reviews", "PUT /profile", "POST /checkout", "GET /payments",
 		"POST /auth/register",
 		"POST /auth/login",
 		"POST /auth/logout",
@@ -206,7 +205,6 @@ func (a *API) run(route string, r *http.Request) (any, error) {
 	case "POST /products/match":
 		return a.match(r)
 	case "POST /search/understand", "POST /assistant/chat":
-		return a.ai(ctx, r.URL.Path, r.Body)
 	case "GET /products/{id}":
 		var p json.RawMessage
 		e := a.Pool.QueryRow(ctx, "SELECT to_jsonb(p)||jsonb_build_object('category',c.name) FROM products p JOIN categories c ON p.category_id=c.id WHERE p.id=$1", id).Scan(&p)
@@ -214,7 +212,6 @@ func (a *API) run(route string, r *http.Request) (any, error) {
 	case "GET /products/{id}/offers":
 		return a.Rows(ctx, "SELECT * FROM offers WHERE product_id=$1 ORDER BY price,seller", id)
 	case "GET /products/{id}/history":
-		return a.Rows(ctx, `SELECT h.* FROM price_history h LEFT JOIN listings l ON l.id=h.listing_id LEFT JOIN external_products x ON x.id=h.external_product_id WHERE coalesce(l.product_id,x.product_id)=$1 ORDER BY h.id DESC LIMIT 100`, id)
 	}
 	token, present := strings.CutPrefix(r.Header.Get("Authorization"), "Bearer ")
 	if !present {

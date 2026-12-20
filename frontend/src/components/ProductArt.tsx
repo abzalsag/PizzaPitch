@@ -1,19 +1,9 @@
 import FashionArt from "./FashionArt";
-import { useId } from "react";
 import { Package } from "lucide-react";
-export default function ProductArt({
-  name,
-  category,
-  shape,
-  color,
-  specs,
-}: {
   name: string;
   category: string;
   shape?: string;
-  color?: string;
   specs?: Record<string, string>;
-}) {
   const id = useId(),
     paint = (s: string) => "url(#" + id + s + ")";
   const kind =

@@ -66,7 +66,6 @@ class Catalog:
         return p
 
     def get_available_offers(self, id):
-        return self.get(self.path(id) + "/offers")[:10]
 
     def get_price_history(self, id):
         return self.get(self.path(id) + "/history")[:20]

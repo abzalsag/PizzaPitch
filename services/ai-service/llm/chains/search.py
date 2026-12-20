@@ -1,7 +1,6 @@
 import re
 from app.schemas import Filters
 from llm.providers.client import generate
-from llm.prompts import SEARCH
 
 
 def pick(text, groups):
@@ -11,7 +10,6 @@ def pick(text, groups):
 
 
 def offline(query):
-    q = query.lower().replace("ё", "е")
     city = pick(
         q,
         {
@@ -156,7 +154,6 @@ def offline(query):
         q,
         {
             "shoes": "аяқ киім|обувь|кроссов|кеды|sneaker",
-            "sport": "спорттық киім|спортивн|спорт шалбар",
             "outerwear": "күртеше|куртк|пальто|бомбер|сырт киім",
             "bags": "сөмке|сумк|рюкзак|backpack",
             "clothing": r"\bкиім|одежд|көйлек|плать|джинс|жейде|рубаш|худи|жемпір|hoodie|jeans|свитер",
@@ -164,7 +161,6 @@ def offline(query):
             "laptop": "ноутбу[кг]|макбук|macbook|laptop",
             "tablet": "планшет|ipad|galaxy tab",
             "speaker": "колонк|динамик|speaker",
-            "camera": "фотоаппарат|камера|camera",
             "tv": r"теледидар|телевизор|\btv\b",
             "watch": "сағат|часы|watch",
             "smartphone": "смартфон|телефон|айфон|iphone|galaxy|редми|redmi|smartphone",
@@ -175,7 +171,6 @@ def offline(query):
         {
             "private": "жеке|частн",
             "business": "дүкен|магазин|бизнес",
-            "external": "маркетплейс",
         },
     )
     q = (
@@ -203,7 +198,6 @@ def offline(query):
         else:
             hi = n
     name = model[0] if model else garment
-    if not (category or brand or name):
         name = re.sub(
             r"\b(найди|мне|покажи|тауып|бер|керек|ізде|сравни|бағасы|цена)\b", "", q
         ).strip()

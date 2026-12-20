@@ -27,7 +27,6 @@ func (a *API) page(w http.ResponseWriter, r *http.Request) {
 		http.NotFound(w, r)
 		return
 	}
-	rows, e := a.Pool.Query(r.Context(), "SELECT seller,seller_type,location,price FROM offers WHERE product_id=$1 AND NOT sample ORDER BY price", id)
 	if e != nil {
 		http.Error(w, "database", 500)
 		return
@@ -46,7 +45,6 @@ func (a *API) page(w http.ResponseWriter, r *http.Request) {
 		if kind == "private" {
 			typ = "Person"
 		}
-		offers = append(offers, M{"@type": "Offer", "url": url, "price": price, "priceCurrency": "KZT", "availability": "https://schema.org/InStock", "areaServed": city, "seller": M{"@type": typ, "name": seller}})
 	}
 	if rows.Err() != nil {
 		http.Error(w, "database", 500)
@@ -54,7 +52,6 @@ func (a *API) page(w http.ResponseWriter, r *http.Request) {
 	}
 	properties := []M{}
 	for k, v := range specs {
-		if k != "_comments" {
 			properties = append(properties, M{"@type": "PropertyValue", "name": k, "value": v})
 		}
 	}
