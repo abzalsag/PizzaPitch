@@ -5,29 +5,6 @@ info:
 servers:
 - url: http://localhost:18089
 paths:
-  /api/v1/brands:
-    get:
-      summary: Count available products per brand across matching offers
-      parameters:
-        - {in: query, name: category, schema: {type: string}}
-        - {in: query, name: location, schema: {type: string}}
-        - {in: query, name: source, schema: {type: string}}
-        - {in: query, name: photos, schema: {type: boolean, default: false}}
-      responses:
-        '200':
-          description: Brands ordered by product count
-          content:
-            application/json:
-              schema:
-                type: array
-                items:
-                  type: object
-                  required: [name, total]
-                  properties:
-                    name: {type: string}
-                    total: {type: integer}
-        '400':
-          description: Invalid photos flag
   /health:
     get:
       responses:
@@ -646,10 +623,6 @@ paths:
               $ref: '#/components/schemas/Match'
   /api/v1/assistant/chat:
     post:
-      parameters:
-        - in: header
-          name: Accept-Language
-          schema: {type: string, enum: [kk, ru, en]}
       responses:
         '200':
           description: Success
@@ -668,7 +641,6 @@ paths:
         content:
           application/json:
             schema:
-              $ref: '#/components/schemas/ChatQuery'
   /api/v1/stores:
     get:
       responses:
@@ -1005,12 +977,6 @@ components:
           nullable: true
         price:
           type: integer
-        seller:
-          type: string
-        location:
-          type: string
-        sample:
-          type: boolean
         recorded_at:
           type: string
       required:
@@ -1127,18 +1093,6 @@ components:
       - listing_id
       - quantity
       - unit_price
-    ChatQuery:
-      type: object
-      additionalProperties: false
-      required: [query]
-      properties:
-        query: {type: string, minLength: 1, maxLength: 500}
-        history:
-          type: array
-          description: Earlier user questions, oldest first
-          maxItems: 4
-          items: {type: string, minLength: 1, maxLength: 500}
-        location: {type: string, nullable: true, maxLength: 50}
     Query:
       type: object
       properties:

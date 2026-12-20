@@ -1,11 +1,7 @@
 from pathlib import Path
-
 import pytest
 from fastapi.testclient import TestClient
-
-from app.core import settings
 from app.main import app
-from llm.chains.search import offline
 from llm.tools import Catalog
 
 client = TestClient(app)
@@ -97,76 +93,3 @@ def test_provider(monkeypatch):
     from llm.agents.shop import chat
 
     assert chat("iphone").product_ids == [4]
-
-
-def test_chat_refine(monkeypatch):
-    calls = []
-
-    def get(self, path, params=None):
-        calls.append(params)
-        if path:
-            return [
-                {"seller": "Shop", "price": 12000, "location": "Astana"},
-                {"seller": "Wrong", "price": 16000, "location": "Almaty"},
-            ]
-        return [{"id": 7, "name": "худи", "price": 12000}]
-
-    monkeypatch.setattr(Catalog, "get", get)
-    result = client.post(
-        "/api/v1/assistant/chat",
-        json={
-            "history": ["almatyda Zara hudi kerek", "M", "Ал Астанада ше?"],
-            "query": "Ең арзанын көрсет",
-        },
-    ).json()
-    assert calls[0]["location"] == "Astana" and calls[0]["brand"] == "Zara"
-    assert calls[0]["size"] == "M" and calls[0]["q"] == "худи"
-    assert "Wrong" not in result["answer"] and "Shop" in result["answer"]
-
-
-def test_chat_compare(monkeypatch):
-    def get(self, path, params=None):
-        if params["q"] == "iphone 15":
-            return [{"id": 11, "name": "iPhone 15", "price": 279000}]
-        assert params["q"] == "galaxy s24"
-        return [{"id": 12, "name": "Galaxy S24", "price": 260000}]
-
-    monkeypatch.setattr(Catalog, "get", get)
-    result = client.post(
-        "/api/v1/assistant/chat", json={"query": "iPhone 15 пен Galaxy S24 салыстыр"}
-    ).json()
-    assert result["product_ids"] == [11, 12]
-    assert "19 000 ₸" in result["answer"]
-
-
-def test_chat_history_limit():
-    assert (
-        client.post(
-            "/api/v1/assistant/chat", json={"query": "M", "history": ["a"] * 5}
-        ).status_code
-        == 422
-    )
-
-
-@pytest.mark.parametrize(
-    "locale, prefix", [("kk", "Сәйкес"), ("ru", "Нет"), ("en", "No matches")]
-)
-def test_language_preference(monkeypatch, locale, prefix):
-    monkeypatch.setattr(Catalog, "get", lambda *args, **kwargs: [])
-    result = client.post(
-        "/api/v1/assistant/chat",
-        headers={"Accept-Language": locale},
-        json={"query": "Samsung"},
-    )
-    assert result.json()["answer"].startswith(prefix)
-
-
-def test_english_filters():
-    f = offline("black shoes size 42 in Almaty under 50k")
-    assert (f.category, f.color, f.size, f.location, f.max_price) == (
-        "shoes",
-        "Қара",
-        "42",
-        "Almaty",
-        50000,
-    )

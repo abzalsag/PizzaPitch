@@ -64,5 +64,3 @@
 - [Canon](https://www.google.com/s2/favicons?domain=canon.com&sz=128)
 - [Nikon](https://www.google.com/s2/favicons?domain=nikon.com&sz=128)
 - [Fujifilm](https://www.google.com/s2/favicons?domain=fujifilm.com&sz=128)
-
-Векторлық белгілердің дереккөзі — [Simple Icons v14](https://github.com/simple-icons/simple-icons/tree/14.0.0/icons). LC Waikiki, Reserved, Columbia, Koton, Converse және H&M интерфейсте мәтінмен берілді.

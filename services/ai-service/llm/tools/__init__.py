@@ -1,5 +1,4 @@
 import httpx
-
 from app.core.settings import GO_URL
 from app.schemas import Filters
 
@@ -67,7 +66,6 @@ class Catalog:
         return p
 
     def get_available_offers(self, id):
-        return self.get(self.path(id) + "/offers")
 
     def get_price_history(self, id):
         return self.get(self.path(id) + "/history")[:20]

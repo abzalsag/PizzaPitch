@@ -1,7 +1,5 @@
 from typing import Literal
 
-from pydantic import BaseModel, ConfigDict, Field, model_validator
-
 
 class Schema(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True, extra="forbid")
@@ -53,14 +51,3 @@ class Matches(Schema):
 class Answer(Schema):
     answer: str
     product_ids: list[int]
-
-
-class ChatQuery(Query):
-    history: list[str] = Field(default_factory=list, max_length=4)
-    location: str | None = Field(default=None, max_length=50)
-
-    @model_validator(mode="after")
-    def valid_history(self):
-        if any(not 1 <= len(q) <= 500 for q in self.history):
-            raise ValueError("invalid history")
-        return self

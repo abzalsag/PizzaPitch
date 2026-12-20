@@ -1,33 +1,9 @@
 import FashionArt from "./FashionArt";
-import { useId, useState } from "react";
 import { Package } from "lucide-react";
-
-type ArtProps = {
   name: string;
   category: string;
-  photo?: string;
-  color?: string;
   shape?: string;
   specs?: Record<string, string>;
-};
-export default function ProductArt(props: ArtProps) {
-  const [failed, fail] = useState("");
-  const photo = props.photo || props.specs?._photo;
-  if (photo && photo !== failed && /^[a-z0-9]+\.(jpg|png|webp)$/.test(photo)) {
-    return (
-      <img
-        alt={props.name}
-        src={"/products/" + photo}
-        className={"productPhoto " + props.category}
-        loading="lazy"
-        decoding="async"
-        onError={() => fail(photo)}
-      />
-    );
-  }
-  return <Illustration {...props} />;
-}
-function Illustration({ name, category, shape, color, specs }: ArtProps) {
   const id = useId(),
     paint = (s: string) => "url(#" + id + s + ")";
   const kind =
