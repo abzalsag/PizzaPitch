@@ -1,4 +1,8 @@
-import httpx, json, logging
+import json
+import logging
+
+import httpx
+
 from app.core import settings
 
 
@@ -51,5 +55,5 @@ def generate(prompt, data, schema, tools=None):
                         }
                     )
     except (ValueError, TypeError, KeyError, IndexError, httpx.HTTPError):
-        logging.warning("Provider failed, using offline logic")
+        logging.getLogger(__name__).warning("Provider failed, using offline logic")
     return None

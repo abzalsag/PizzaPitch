@@ -65,6 +65,7 @@ func New(c config.Config, s *repository.Store) http.Handler {
 	}))
 	for _, pattern := range []string{
 		"GET /health",
+		"GET /brands", "GET /stores", "GET /products/{id}/reviews", "PUT /products/{id}/reviews", "PUT /profile", "POST /checkout", "GET /payments",
 		"POST /auth/register",
 		"POST /auth/login",
 		"POST /auth/logout",
@@ -193,6 +194,8 @@ func (a *API) run(route string, r *http.Request) (any, error) {
 		return ok, nil
 	case "POST /auth/register", "POST /auth/login":
 		return a.auth(r, route == "POST /auth/register")
+	case "GET /brands":
+		return a.brands(r)
 	case "GET /stores":
 		return a.Rows(ctx, `SELECT 'm'||s.id AS code,s.name,s.logo,s.kind,count(distinct e.product_id) AS total, array_agg(distinct e.location) AS cities FROM external_sources s JOIN external_products e ON e.source_id=s.id WHERE e.available GROUP BY s.id
  UNION ALL SELECT 's'||s.id,s.name,'',s.kind,count(distinct l.product_id),array_agg(distinct l.location) FROM sellers s JOIN listings l ON l.seller_id=s.id WHERE l.stock>0 GROUP BY s.id ORDER BY total DESC,name`)
@@ -205,6 +208,7 @@ func (a *API) run(route string, r *http.Request) (any, error) {
 	case "POST /products/match":
 		return a.match(r)
 	case "POST /search/understand", "POST /assistant/chat":
+		return a.ai(ctx, r.URL.Path, r.Body, r.Header.Get("Accept-Language"))
 	case "GET /products/{id}":
 		var p json.RawMessage
 		e := a.Pool.QueryRow(ctx, "SELECT to_jsonb(p)||jsonb_build_object('category',c.name) FROM products p JOIN categories c ON p.category_id=c.id WHERE p.id=$1", id).Scan(&p)
@@ -212,6 +216,12 @@ func (a *API) run(route string, r *http.Request) (any, error) {
 	case "GET /products/{id}/offers":
 		return a.Rows(ctx, "SELECT * FROM offers WHERE product_id=$1 ORDER BY price,seller", id)
 	case "GET /products/{id}/history":
+		return a.Rows(ctx, `SELECT h.*,o.location,o.seller,o.sample FROM offers o
+        CROSS JOIN LATERAL (
+          SELECT * FROM price_history ph
+          WHERE ph.listing_id=o.listing_id OR ph.external_product_id=o.external_id
+          ORDER BY ph.recorded_at DESC, ph.id DESC LIMIT 120
+        ) h WHERE o.product_id=$1 ORDER BY h.recorded_at DESC,h.id DESC`, id)
 	}
 	token, present := strings.CutPrefix(r.Header.Get("Authorization"), "Bearer ")
 	if !present {
@@ -301,8 +311,12 @@ func (a *API) run(route string, r *http.Request) (any, error) {
 		if len(b.Specs) > 30 || len(b.Description) > 5000 {
 			return nil, invalid
 		}
-		delete(b.Specs, "_comments")
-		delete(b.Specs, "_shape")
+		// Photo attribution and illustration metadata belong to the curated feed.
+		for key := range b.Specs {
+			if strings.HasPrefix(key, "_") {
+				delete(b.Specs, key)
+			}
+		}
 		if b.Specs == nil {
 			b.Specs = map[string]string{}
 		}

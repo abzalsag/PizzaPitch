@@ -27,6 +27,7 @@ func (a *API) page(w http.ResponseWriter, r *http.Request) {
 		http.NotFound(w, r)
 		return
 	}
+	rows, e := a.Pool.Query(r.Context(), "SELECT seller,seller_type,location,price FROM offers WHERE product_id=$1 AND NOT sample ORDER BY price, seller, location", id)
 	if e != nil {
 		http.Error(w, "database", 500)
 		return
@@ -45,6 +46,7 @@ func (a *API) page(w http.ResponseWriter, r *http.Request) {
 		if kind == "private" {
 			typ = "Person"
 		}
+		offers = append(offers, M{"@type": "Offer", "url": url, "price": price, "priceCurrency": "KZT", "availability": "https://schema.org/InStock", "areaServed": city, "eligibleRegion": M{"@type": "City", "name": city, "containedInPlace": M{"@type": "Country", "name": "Kazakhstan"}}, "seller": M{"@type": typ, "name": seller}})
 	}
 	if rows.Err() != nil {
 		http.Error(w, "database", 500)
@@ -52,10 +54,16 @@ func (a *API) page(w http.ResponseWriter, r *http.Request) {
 	}
 	properties := []M{}
 	for k, v := range specs {
+		if !strings.HasPrefix(k, "_") {
 			properties = append(properties, M{"@type": "PropertyValue", "name": k, "value": v})
 		}
 	}
 	schema := M{"@context": "https://schema.org", "@type": "Product", "url": url, "name": name, "brand": M{"@type": "Brand", "name": brand}, "description": description, "additionalProperty": properties, "offers": offers}
+	if len(offers) > 0 {
+		schema["offers"] = M{"@type": "AggregateOffer", "lowPrice": offers[0]["price"], "highPrice": offers[len(offers)-1]["price"], "priceCurrency": "KZT", "offerCount": len(offers), "offers": offers}
+	} else {
+		delete(schema, "offers")
+	}
 	w.Header().Set("Content-Type", "text/html; charset=utf-8")
 	productPage.Execute(w, M{"Name": brand + " " + name, "Description": description, "URL": url, "Demo": len(offers) == 0, "Offers": offers, "Schema": schema})
 }

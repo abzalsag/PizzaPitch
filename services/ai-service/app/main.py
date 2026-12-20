@@ -1,9 +1,10 @@
 import httpx
-from pydantic import ValidationError
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse
-from app.routes.api import router
+from pydantic import ValidationError
+
 from app.core.settings import KEY
+from app.routes.api import router
 
 app = FastAPI(title="PizzaPitch AI", version="1.0")
 app.include_router(router)

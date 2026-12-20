@@ -1,6 +1,10 @@
 """Run only against an isolated, migrated database with demo.sql loaded."""
 
-import json, os, uuid, concurrent.futures
+import concurrent.futures
+import json
+import os
+import uuid
+
 import httpx
 from websockets.sync.client import connect
 
@@ -29,7 +33,12 @@ query = {"query": "Алматыда 300 мыңға дейін айфон кер�
 items = call("POST", "search", data=query)
 assert any(i["name"] == "iPhone 15" and i["price"] == 279000 for i in items)
 assert len(call("GET", "stores")) >= 22
-assert len(call("GET", "products")) >= 140
+products = call("GET", "products")
+assert len(products) >= 140
+photos = [p for p in products if p["photo"]]
+assert len(photos) >= 289
+assert sum(b["total"] for b in call("GET", "brands?photos=true")) == len(photos)
+call("GET", "brands?photos=invalid", status=400)
 assert items[0]["id"] in call("POST", "assistant/chat", data=query)["product_ids"]
 assert (
     call(
@@ -47,9 +56,22 @@ call("POST", "products", buyer, {}, 403)
 for t in [seller, other]:
     call("POST", "sellers", t, {"name": "Test", "kind": "private"})
 name = uuid.uuid4().hex
-p = call("POST", "products", seller, {"name": name, "category_id": 1, "brand": "Test"})[
-    "id"
-]
+p = call(
+    "POST",
+    "products",
+    seller,
+    {
+        "name": name,
+        "category_id": 1,
+        "brand": "Test",
+        "specs": {
+            "_photo": "ss.jpg",
+            "_origin": "https://example.test",
+            "color": "green",
+        },
+    },
+)["id"]
+assert call("GET", f"products/{p}")["specs"] == {"color": "green"}
 l = call(
     "POST",
     "listings",

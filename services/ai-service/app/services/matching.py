@@ -1,8 +1,9 @@
 import re
 from difflib import SequenceMatcher
+
 from app.schemas import Matches, Score
-from llm.providers.client import generate
 from llm.prompts import MATCH
+from llm.providers.client import generate
 
 
 def tokens(product):

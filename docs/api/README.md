@@ -57,3 +57,11 @@ GET /stores әр сатушының cities тізімін береді. Бұл �
 GET /products және POST /search сұраулары size, color, source және location параметрлерін бірге қабылдайды. Мысалы, `GET /api/v1/products?brand=Zara&location=Almaty&size=M`. Демо киімнің өлшемдері products.specs ішіндегі «Өлшемдер» жолында үтір және бос орынмен бөлінеді. Тауардың өлшемдері бар болса, POST /checkout денесіндегі size сол тізімде болуы керек. Таңдау demo_payments кестесінде сақталады. Нақты қалдық өлшемге бөлек бөлінбеген.
 
 Демо витринаны дайындағанда [Dostyk Plaza](https://dostykplaza.kz/), [Forum Almaty](https://forumalmaty.kz/) және [Forbes Kazakhstan](https://forbes.kz/articles/inditex-sozdaet-v-kazahstane-logisticheskiy-hab-dlya-tsentralnoy-azii-fa8497) материалдары қаралды. Логотиптердің [дереккөздері](logos.md).
+
+### Бағаны қала мен дүкен бойынша салыстыру
+
+`GET /api/v1/products/{id}/history` әр қолжетімді ұсыныстың соңғы 120 жазбасын жаңасынан бастап береді. Жергілікті ұсынысты `listing_id`, сыртқы ұсынысты `external_product_id` арқылы ажыратамыз. Графикте кезең алдындағы соңғы баға бастапқы мән ретінде алынады. Бұрынғы баға белгісіз болса, сызық алғашқы жазбадан басталады. Айырма жеткізу ақысын қамтымайды.
+
+`database/price-trends.sql` тек demo.example арнасындағы бір жазбасы бар демо ұсыныстарға модельденген тарих қосады. Сатушылардың өз бағаларын PostgreSQL триггері тіркейді. Жария тауар беттеріндегі AggregateOffer құрылымына тек демо емес ұсыныстар кіреді.
+
+График есебін Node.js 24 ортасында `cd frontend && node --test tests/prices.test.mjs` командасымен тексеруге болады.

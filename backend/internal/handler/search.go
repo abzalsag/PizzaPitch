@@ -14,12 +14,19 @@ import (
 	"time"
 )
 
+func (a *API) ai(ctx context.Context, path string, body io.Reader, locale ...string) (json.RawMessage, error) {
 	bad := problem{502, "AI service unavailable"}
 	req, e := http.NewRequestWithContext(ctx, "POST", a.AI+path, body)
 	if e != nil {
 		return nil, bad
 	}
 	req.Header.Set("Content-Type", "application/json")
+	if len(locale) > 0 {
+		switch locale[0] {
+		case "kk", "ru", "en":
+			req.Header.Set("Accept-Language", locale[0])
+		}
+	}
 	resp, e := (&http.Client{Timeout: 35 * time.Second}).Do(req)
 	if e != nil {
 		return nil, bad
